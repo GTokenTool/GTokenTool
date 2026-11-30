@@ -1,12 +1,38 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="GTokenTool — launch and operate tokens on multiple chains" width="100%">
+  <img src="./assets/banner-small.png" alt="GTokenTool" width="340">
 </p>
 
-<h1 align="center">GTokenTool</h1>
+<p align="center">
+  <strong>Multi-chain token launch and operations toolkit.</strong><br>
+  <sub>No code required — connect a wallet and deploy in minutes.</sub>
+</p>
 
 <p align="center">
-  Multi-chain token launch and operations toolkit.<br>
-  <sub>No code required — connect a wallet and deploy in minutes.</sub>
+  <a href="#features">Features</a> ·
+  <a href="#chains">Chains</a> ·
+  <a href="#get-started">Get started</a> ·
+  <a href="#docs">Docs</a> ·
+  <a href="#security">Security</a>
+</p>
+
+<p align="center">
+  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">BNB Chain</a> ·
+  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Ethereum</a> ·
+  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Base</a> ·
+  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Arbitrum</a> ·
+  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Polygon</a> ·
+  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">opBNB</a> ·
+  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Core</a> ·
+  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">X Layer</a> ·
+  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Conflux</a> ·
+  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">ApeChain</a> ·
+  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Morph</a> ·
+  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Robinhood</a> ·
+  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">ARC</a> ·
+  <a href="https://sol.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Solana</a> ·
+  <a href="https://sui.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Sui</a> ·
+  <a href="https://tron.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Tron</a> ·
+  <a href="https://ton.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme">TON</a>
 </p>
 
 <p align="center">
@@ -29,19 +55,7 @@
   <a href="docs/lang/README.hi.md">हिन्दी</a>
 </p>
 
-<p align="center">
-  <a href="#features">Features</a> ·
-  <a href="#chains">Chains</a> ·
-  <a href="#get-started">Get started</a> ·
-  <a href="#docs">Docs</a> ·
-  <a href="#security">Security</a>
-</p>
-
 ---
-
-**[Launch on BNB Chain →](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme)** &nbsp;·&nbsp;
-**[Launch on Solana →](https://sol.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme)** &nbsp;·&nbsp;
-**[All tools →](https://www.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme)**
 
 ## Features
 
