@@ -43,11 +43,11 @@ GTokenTool 是一个无需写代码的代币发行与运营平台。连接钱包
 
 | 链 | 站点 | 核心优势 |
 | --- | --- | --- |
-| EVM（BNB Chain、Ethereum、Base、Arbitrum 等 13 条） | [gtokentool.com](https://www.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-evm) | **13 条 EVM 一站打通**：发币、建池、锁仓、批量、预售同账号完成 |
-| Solana | [sol.gtokentool.com](https://sol.gtokentool.com/zh-CN?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sol) | **覆盖最全**：Pump 捆绑发币、跟卖机器人与定向买入、市值机器人 |
-| Sui | [sui.gtokentool.com](https://sui.gtokentool.com/zh-CN?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sui) | **Cetus 建池并锁 LP**；批量工具与市值机器人 |
-| Tron | [tron.gtokentool.com](https://tron.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-tron) | **批量发送与归集**；能量租赁让 TRC-20 转账更省 |
-| TON | [ton.gtokentool.com](https://ton.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-ton) | **Jetton 发币 + STON.fi 建池**；批量发送 |
+| EVM（BNB Chain、Ethereum、Base、Arbitrum 等 13 条） | [gtokentool.com](https://www.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-evm) | **13 条 EVM 一站打通**：发币、建池、锁仓、批量、预售等全部同账号完成 |
+| Solana | [sol.gtokentool.com](https://sol.gtokentool.com/zh-CN?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sol) | **覆盖最全**：Pump 捆绑发币、跟卖机器人、定向买入、市值机器人等 |
+| Sui | [sui.gtokentool.com](https://sui.gtokentool.com/zh-CN?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sui) | **Cetus 建池并锁 LP**，另有批量工具、市值机器人等 |
+| Tron | [tron.gtokentool.com](https://tron.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-tron) | **批量发送与归集**，另有能量租赁让 TRC-20 转账更省等 |
+| TON | [ton.gtokentool.com](https://ton.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-ton) | **Jetton 发币 + STON.fi 建池**，另有批量发送等 |
 
 ## 支持的链
 
