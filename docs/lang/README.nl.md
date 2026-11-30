@@ -8,12 +8,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gtokentool.com/nl/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-launch"><strong>Token maken →</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.gtokentool.com/nl?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-tools"><strong>Alle tools bekijken →</strong></a>
-</p>
-
-<p align="center">
   <a href="../README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
@@ -38,6 +32,16 @@
 ## Wat het doet
 
 GTokenTool is een no-code platform om tokens te lanceren en te beheren. Verbind een wallet, kies een chain en een tokentype en deploy binnen enkele minuten; met hetzelfde account voeg je liquiditeit toe en vergrendel je die, stuur je airdrops naar veel wallets, draai je presales en staking, en beheer je volume of copy trading. Dekt 13 EVM-chains plus Solana, Sui, Tron en TON.
+
+## Snelstart
+
+| Chain | Site | Sterk punt |
+| --- | --- | --- |
+| EVM (13 chains incl. BNB Chain, Ethereum, Base, Arbitrum) | [gtokentool.com](https://www.gtokentool.com/nl?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-evm) | **13 EVM-chains op één plek**: lanceren, pools, locks, bulkverzending en presales met één account |
+| Solana | [sol.gtokentool.com](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sol) | **Meest complete dekking**: Pump-bundle-lanceringen, copy-sell-bots, gerichte aankopen, volume-bots en meer |
+| Sui | [sui.gtokentool.com](https://sui.gtokentool.com/nl?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sui) | **Cetus-pools met LP-lock**, plus bulk-tools en volume-bot |
+| Tron | [tron.gtokentool.com](https://tron.gtokentool.com/nl?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-tron) | **Bulkverzending en verzamelen**, plus energy-huur voor goedkopere TRC-20-transfers |
+| TON | [ton.gtokentool.com](https://ton.gtokentool.com/nl?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-ton) | **Jetton-lancering en STON.fi-pools**, plus bulkverzending |
 
 ## Chains
 
@@ -100,6 +104,35 @@ Solana, Sui, Tron en TON hebben elk een eigen site met eigen tools, en Solana is
 2. **Kies chain en tokentype** — standaard, belasting, holder-reward, samengestelde rente en meer
 3. **Vul parameters in en deploy** — bevestig de kosten vóór ondertekening; een mislukte deploy wordt niet in rekening gebracht
 
+## Kosten
+
+De platformkosten staan per chain en template op de lanceerpagina — vóór het verbinden van een wallet en nogmaals vóór ondertekening. Netwerkgas komt apart. Regels voor bulk-, lock- en volume-tools staan in de [kostengids](https://docs.gtokentool.com/fu-wu-fei-yong?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=fees).
+
+## Veelgestelde vragen
+
+**Moet ik kunnen programmeren om een token te lanceren?**
+
+Nee. Verbind een wallet, kies chain en template, vul naam en supply in en bevestig.
+
+**Wat kost het?**
+
+De platformkosten verschillen per chain en template en staan op de lanceerpagina; netwerkgas is apart.
+
+**Is een token maken hetzelfde als een beursnotering?**
+
+Nee. Lanceren deployt alleen het contract; om te handelen maak je een pool met liquiditeit, notering bepaalt de beurs.
+
+**Kan ik naam of logo later wijzigen?**
+
+Ja, naam, symbool en logo in de token-console. Belasting- en beloningsparameters liggen bij de meeste templates vast bij deploy.
+
+**Waar staat de contractbroncode?**
+
+De [contract-repository](https://github.com/GTokenTool/GTokenTool-Contract) publiceert de Solidity-contracten; adressen zijn te checken in de explorer.
+
+**Mijn tokens zijn vergrendeld — wat nu?**
+
+Locks gelden alleen voor je eigen tokens en LP. De ontgrendeltijd staat on-chain en de [lock-tool](https://www.gtokentool.com/nl/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) toont de status.
 ## Documentatie
 
 - [Handleidingen](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — stap voor stap per tool

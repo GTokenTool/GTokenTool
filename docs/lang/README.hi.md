@@ -8,12 +8,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gtokentool.com/hi/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-launch"><strong>टोकन बनाएं →</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.gtokentool.com/hi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-tools"><strong>सारे टूल देखें →</strong></a>
-</p>
-
-<p align="center">
   <a href="../README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
@@ -38,6 +32,16 @@
 ## यह क्या करता है
 
 GTokenTool एक नो-कोड प्लेटफ़ॉर्म है जिससे टोकन लॉन्च और मैनेज किए जाते हैं। वॉलेट जोड़ें, चेन और टोकन टाइप चुनें और कुछ ही मिनटों में डिप्लॉय करें; उसी अकाउंट से लिक्विडिटी जोड़ें और लॉक करें, कई वॉलेट्स को एयरड्रॉप भेजें, प्रीसेल और स्टेकिंग चलाएं, और वॉल्यूम या कॉपी ट्रेडिंग मैनेज करें। 13 EVM चेन के साथ Solana, Sui, Tron और TON सपोर्टेड हैं।
+
+## त्वरित एक्सेस
+
+| चेन | साइट | खासियत |
+| --- | --- | --- |
+| EVM (BNB Chain, Ethereum, Base, Arbitrum सहित 13 चेन) | [gtokentool.com](https://www.gtokentool.com/hi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-evm) | **13 EVM चेन एक जगह**: लॉन्च, पूल, लॉक, बल्क सेंड और प्रीसेल एक ही अकाउंट से |
+| Solana | [sol.gtokentool.com](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sol) | **सबसे व्यापक कवरेज**: Pump बंडल लॉन्च, कॉपी-सेल बॉट, टारगेट बाय, वॉल्यूम बॉट और अन्य |
+| Sui | [sui.gtokentool.com](https://sui.gtokentool.com/hi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sui) | **Cetus पूल और LP लॉक**, साथ में बल्क टूल और वॉल्यूम बॉट |
+| Tron | [tron.gtokentool.com](https://tron.gtokentool.com/hi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-tron) | **बल्क सेंड और समेटना**, साथ में एनर्जी किराया जिससे TRC-20 ट्रांसफर सस्ता |
+| TON | [ton.gtokentool.com](https://ton.gtokentool.com/hi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-ton) | **Jetton लॉन्च और STON.fi पूल**, साथ में बल्क सेंड |
 
 ## सपोर्टेड चेन
 
@@ -100,6 +104,35 @@ Solana, Sui, Tron और TON की अपनी साइट और अपन�
 2. **चेन और टोकन टाइप चुनें** — स्टैंडर्ड, टैक्स, होल्डर-रिवॉर्ड, कंपाउंडिंग और अन्य
 3. **पैरामीटर भरें और डिप्लॉय करें** — साइन से पहले फीस कन्फ़र्म करें; असफल डिप्लॉय पर शुल्क नहीं लगता
 
+## शुल्क
+
+प्लेटफ़ॉर्म शुल्क हर चेन और टेम्पलेट के हिसाब से लॉन्च पेज पर दिखता है — वॉलेट जोड़ने से पहले और साइन करने से पहले। नेटवर्क गैस अलग है। बल्क, लॉक और वॉल्यूम टूल के नियम [शुल्क गाइड](https://docs.gtokentool.com/fu-wu-fei-yong?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=fees) में हैं।
+
+## अक्सर पूछे जाने वाले सवाल
+
+**टोकन लॉन्च करने के लिए कोडिंग आनी चाहिए?**
+
+नहीं। वॉलेट जोड़ें, चेन और टेम्पलेट चुनें, नाम और सप्लाई भरें, फिर कन्फर्म करें।
+
+**इसका खर्च कितना है?**
+
+प्लेटफ़ॉर्म शुल्क चेन और टेम्पलेट के हिसाब से बदलता है और लॉन्च पेज पर दिखता है; नेटवर्क गैस अलग है।
+
+**टोकन बनाना और एक्सचेंज पर लिस्ट होना एक ही बात है?**
+
+नहीं। लॉन्च सिर्फ कॉन्ट्रैक्ट डिप्लॉय करता है; ट्रेडिंग के लिए पूल बनाकर लिक्विडिटी जोड़नी होती है, लिस्टिंग एक्सचेंज तय करता है।
+
+**बाद में नाम या लोगो बदल सकते हैं?**
+
+हाँ, नाम, सिंबल और लोगो टोकन कंसोल से। ज़्यादातर टेम्पलेट में टैक्स और रिवॉर्ड डिप्लॉय पर तय हो जाते हैं।
+
+**कॉन्ट्रैक्ट सोर्स कहाँ है?**
+
+[कॉन्ट्रैक्ट रिपो](https://github.com/GTokenTool/GTokenTool-Contract) में Solidity कॉन्ट्रैक्ट्स हैं; एड्रेस एक्सप्लोरर पर जाँच सकते हैं।
+
+**मेरे टोकन लॉक हैं, क्या करें?**
+
+लॉक सिर्फ आपके टोकन और LP पर लागू होता है। अनलॉक समय ऑन-चेन है, [लॉक टूल](https://www.gtokentool.com/hi/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) स्थिति दिखाता है।
 ## डॉक्यूमेंटेशन
 
 - [गाइड](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — हर टूल के लिए स्टेप-बाय-स्टेप

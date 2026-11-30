@@ -8,12 +8,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gtokentool.com/vi/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-launch"><strong>Tạo token →</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.gtokentool.com/vi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-tools"><strong>Xem toàn bộ công cụ →</strong></a>
-</p>
-
-<p align="center">
   <a href="../README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
@@ -38,6 +32,16 @@
 ## Nền tảng này làm gì
 
 GTokenTool là nền tảng không cần code để phát hành và vận hành token. Kết nối ví, chọn chuỗi và loại token rồi triển khai trong vài phút; cùng một tài khoản bạn có thể thêm và khóa thanh khoản, airdrop tới nhiều ví, chạy presale và staking, quản lý volume hoặc copy trade. Hỗ trợ 13 mạng EVM cùng Solana, Sui, Tron và TON.
+
+## Truy cập nhanh
+
+| Mạng | Trang | Điểm mạnh |
+| --- | --- | --- |
+| EVM (13 mạng gồm BNB Chain, Ethereum, Base, Arbitrum) | [gtokentool.com](https://www.gtokentool.com/vi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-evm) | **13 mạng EVM trong một nơi**: phát hành, pool, khóa, gửi hàng loạt và presale bằng cùng một tài khoản |
+| Solana | [sol.gtokentool.com](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sol) | **Phủ rộng nhất**: phát hành bundle trên Pump, bot copy-sell, mua nhắm mục tiêu, bot volume và hơn thế |
+| Sui | [sui.gtokentool.com](https://sui.gtokentool.com/vi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sui) | **Pool Cetus và khóa LP**, cùng công cụ hàng loạt và bot volume |
+| Tron | [tron.gtokentool.com](https://tron.gtokentool.com/vi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-tron) | **Gửi hàng loạt và gom ví**, kèm thuê energy giúp chuyển TRC-20 rẻ hơn |
+| TON | [ton.gtokentool.com](https://ton.gtokentool.com/vi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-ton) | **Phát hành Jetton và pool STON.fi**, cùng gửi hàng loạt |
 
 ## Mạng hỗ trợ
 
@@ -100,6 +104,35 @@ Solana, Sui, Tron và TON có site riêng với bộ công cụ riêng, trong đ
 2. **Chọn mạng và loại token** — tiêu chuẩn, có thuế, thưởng holder, lãi kép và hơn thế
 3. **Nhập tham số và deploy** — xác nhận phí trước khi ký; deploy lỗi không bị tính phí
 
+## Chi phí
+
+Phí nền tảng hiển thị theo từng mạng và mẫu ngay trên trang phát hành, trước khi kết nối ví và trước khi ký. Gas mạng tính riêng. Quy tắc cho công cụ hàng loạt, khóa và volume nằm trong [hướng dẫn phí](https://docs.gtokentool.com/fu-wu-fei-yong?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=fees).
+
+## Câu hỏi thường gặp
+
+**Có cần biết code để phát hành token không?**
+
+Không. Kết nối ví, chọn mạng và mẫu, điền tên và nguồn cung rồi xác nhận.
+
+**Chi phí bao nhiêu?**
+
+Phí nền tảng tùy mạng và mẫu, hiển thị ngay trên trang phát hành; gas mạng tính riêng.
+
+**Tạo token có giống lên sàn không?**
+
+Không. Phát hành chỉ triển khai hợp đồng; muốn giao dịch phải tự tạo pool và thêm thanh khoản, việc lên sàn do sàn quyết định.
+
+**Phát hành xong có đổi tên hay logo được không?**
+
+Được, tại bảng điều khiển token. Thuế và thưởng với phần lớn mẫu được cố định khi triển khai.
+
+**Mã nguồn hợp đồng ở đâu?**
+
+[Kho contract](https://github.com/GTokenTool/GTokenTool-Contract) công bố hợp đồng Solidity; địa chỉ kiểm tra được trên explorer.
+
+**Token của tôi bị khóa thì sao?**
+
+Khóa chỉ áp dụng cho token và LP của chính bạn. Thời gian mở khóa ghi trên chuỗi, [công cụ khóa](https://www.gtokentool.com/vi/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) hiển thị trạng thái.
 ## Tài liệu
 
 - [Hướng dẫn](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — từng bước cho mọi công cụ

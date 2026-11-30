@@ -8,12 +8,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-launch"><strong>トークンを作成 →</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.gtokentool.com/ja?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-tools"><strong>すべてのツールを見る →</strong></a>
-</p>
-
-<p align="center">
   <a href="../README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
@@ -38,6 +32,16 @@
 ## 概要
 
 GTokenTool はコード不要でトークンの発行と運用ができるプラットフォームです。ウォレットを接続し、チェーンとトークンの種類を選ぶだけで数分でデプロイ。同じアカウントで流動性の追加とロック、複数ウォレットへのエアドロップ、プレセールやステーキングの運用、出来高管理やコピートレードまで行えます。13 の EVM チェーンに加え、Solana、Sui、Tron、TON に対応しています。
+
+## クイックアクセス
+
+| チェーン | サイト | 強み |
+| --- | --- | --- |
+| EVM（BNB Chain、Ethereum、Base、Arbitrum など 13 チェーン） | [gtokentool.com](https://www.gtokentool.com/ja?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-evm) | **13 の EVM チェーンを一か所で**：発行・プール・ロック・一括送金・プレセールを同一アカウントで |
+| Solana | [sol.gtokentool.com](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sol) | **対応が最も充実**：Pump のバンドル発行、コピーセル bot、ターゲット買い、出来高 bot など |
+| Sui | [sui.gtokentool.com](https://sui.gtokentool.com/ja?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sui) | **Cetus のプール作成と LP ロック**、ほかに一括ツールと出来高 bot |
+| Tron | [tron.gtokentool.com](https://tron.gtokentool.com/ja?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-tron) | **一括送金と集約**、エネルギー租用で TRC-20 の送金コストを抑えられる |
+| TON | [ton.gtokentool.com](https://ton.gtokentool.com/ja?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-ton) | **Jetton 発行と STON.fi プール**、ほかに一括送金 |
 
 ## 対応チェーン
 
@@ -100,6 +104,35 @@ Solana、Sui、Tron、TON はそれぞれ専用サイトと独自のツール群
 2. **チェーンとトークンの種類を選択** — 標準、税制、ホルダー還元、複利など
 3. **パラメータを入力してデプロイ** — 署名前に手数料を確認。デプロイ失敗時は課金されません
 
+## 手数料
+
+プラットフォーム手数料は「チェーン × テンプレート」ごとに発行ページで表示され、ウォレット接続前と署名前に確認できます。ネットワーク手数料は別途かかります。一括送金・ロック・出来高ツールの規則は[手数料ガイド](https://docs.gtokentool.com/fu-wu-fei-yong?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=fees)にまとめています。
+
+## よくある質問
+
+**コードを書けなくても発行できますか？**
+
+はい。ウォレット接続、チェーンとテンプレートの選択、名前と供給量の入力だけです。
+
+**発行費用はいくらですか？**
+
+プラットフォーム手数料はチェーンとテンプレートで変わり、発行ページに表示されます。ネットワーク手数料も別途必要です。
+
+**トークン作成と取引所上場は同じですか？**
+
+いいえ。作成はコントラクトのデプロイのみで、取引には自分でプールを作り流動性を追加する必要があります。
+
+**発行後に名前やアイコンは変更できますか？**
+
+名前・シンボル・アイコンはトークンコンソールで変更できます。税率や分配などは多くのテンプレートでデプロイ時に確定します。
+
+**コントラクトのソースはどこにありますか？**
+
+[contract リポジトリ](https://github.com/GTokenTool/GTokenTool-Contract) で Solidity を公開しています。
+
+**トークンがロックされた場合は？**
+
+ロックは自分のトークンと LP にのみ適用され、解除時刻はオンチェーンです。[ロックツール](https://www.gtokentool.com/ja/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)で状態を確認できます。
 ## ドキュメント
 
 - [使い方ガイド](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — ツールごとの手順

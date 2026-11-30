@@ -8,12 +8,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gtokentool.com/pt-BR/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-launch"><strong>Criar um token →</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.gtokentool.com/pt-BR?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-tools"><strong>Ver todas as ferramentas →</strong></a>
-</p>
-
-<p align="center">
   <a href="../README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
@@ -38,6 +32,16 @@
 ## O que ele faz
 
 O GTokenTool é uma plataforma sem código para lançar e gerenciar tokens. Conecte sua carteira, escolha uma rede e um tipo de token, e faça o deploy em minutos; com a mesma conta você adiciona e trava liquidez, envia airdrops para muitas carteiras, roda pré-vendas e staking, e gerencia volume ou copy trade. Cobre 13 redes EVM mais Solana, Sui, Tron e TON.
+
+## Acesso rápido
+
+| Rede | Site | Diferencial |
+| --- | --- | --- |
+| EVM (13 redes incl. BNB Chain, Ethereum, Base, Arbitrum) | [gtokentool.com](https://www.gtokentool.com/pt-BR?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-evm) | **13 redes EVM em um só lugar**: lançamento, pools, bloqueios, envio em massa e pré-vendas na mesma conta |
+| Solana | [sol.gtokentool.com](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sol) | **A cobertura mais ampla**: lançamentos com bundle na Pump, bots copy-sell, compras direcionadas e bots de volume |
+| Sui | [sui.gtokentool.com](https://sui.gtokentool.com/pt?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sui) | **Pools na Cetus com bloqueio de LP**, além de ferramentas em massa e bot de volume |
+| Tron | [tron.gtokentool.com](https://tron.gtokentool.com/pt-BR?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-tron) | **Envio em massa e consolidação**, com aluguel de energia para baratear transferências TRC-20 |
+| TON | [ton.gtokentool.com](https://ton.gtokentool.com/pt?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-ton) | **Lançamento de Jetton e pools na STON.fi**, além de envio em massa |
 
 ## Redes
 
@@ -100,6 +104,35 @@ Solana, Sui, Tron e TON têm site próprio e conjunto próprio de ferramentas, e
 2. **Escolha a rede e o tipo de token** — padrão, com taxa, recompensas para holders, juros compostos e mais
 3. **Preencha os parâmetros e faça o deploy** — confirme a taxa antes de assinar; deploy que falha não é cobrado
 
+## Tarifas
+
+A tarifa da plataforma aparece por rede e modelo na página de lançamento, antes de conectar a carteira e novamente antes de assinar. O gas da rede é separado. As regras de envio em massa, bloqueios e volume estão no [guia de tarifas](https://docs.gtokentool.com/fu-wu-fei-yong?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=fees).
+
+## Perguntas frequentes
+
+**Preciso saber programar para lançar um token?**
+
+Não. Conecte a carteira, escolha rede e modelo, preencha nome e supply e confirme na carteira.
+
+**Quanto custa?**
+
+A tarifa varia por rede e modelo e aparece na página de lançamento; o gas da rede é à parte.
+
+**Criar um token é o mesmo que listar numa exchange?**
+
+Não. Lançar apenas faz o deploy do contrato; para negociar é preciso criar o pool e adicionar liquidez, e a listagem depende da exchange.
+
+**Posso mudar nome ou logo depois?**
+
+Sim, nome, símbolo e logo no console do token. Taxas e recompensas ficam definidas no deploy na maioria dos modelos.
+
+**Onde está o código do contrato?**
+
+O [repositório de contratos](https://github.com/GTokenTool/GTokenTool-Contract) publica os contratos Solidity; os endereços são verificáveis no explorer.
+
+**Meu token está travado, e agora?**
+
+O bloqueio só se aplica aos seus próprios tokens e LP. A data fica on-chain e a [ferramenta de bloqueio](https://www.gtokentool.com/pt-BR/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) mostra a situação.
 ## Documentação
 
 - [Guias](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — passo a passo de cada ferramenta

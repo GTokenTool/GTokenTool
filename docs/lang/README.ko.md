@@ -8,12 +8,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gtokentool.com/ko/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-launch"><strong>토큰 만들기 →</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.gtokentool.com/ko?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-tools"><strong>전체 도구 보기 →</strong></a>
-</p>
-
-<p align="center">
   <a href="../README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
@@ -38,6 +32,16 @@
 ## 무엇을 하는가
 
 GTokenTool은 코드 없이 토큰을 발행하고 운영하는 플랫폼입니다. 지갑을 연결하고 체인과 토큰 유형을 고르면 몇 분 만에 배포됩니다. 같은 계정에서 유동성 추가와 락업, 여러 지갑으로 에어드랍, 프리세일과 스테이킹 운영, 거래량 관리와 카피 트레이딩까지 할 수 있습니다. 13개 EVM 체인과 Solana, Sui, Tron, TON을 지원합니다.
+
+## 빠른 시작
+
+| 체인 | 사이트 | 핵심 강점 |
+| --- | --- | --- |
+| EVM(BNB Chain, Ethereum, Base, Arbitrum 등 13개 체인) | [gtokentool.com](https://www.gtokentool.com/ko?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-evm) | **13개 EVM 체인을 한 곳에서**: 발행·풀·락업·대량 전송·프리세일을 같은 계정으로 |
+| Solana | [sol.gtokentool.com](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sol) | **가장 폭넓은 지원**: Pump 번들 발행, 카피셀 봇, 타깃 매수, 거래량 봇 등 |
+| Sui | [sui.gtokentool.com](https://sui.gtokentool.com/ko?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sui) | **Cetus 풀 생성과 LP 락업**, 대량 도구와 거래량 봇도 제공 |
+| Tron | [tron.gtokentool.com](https://tron.gtokentool.com/ko?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-tron) | **대량 전송과 모으기**, 에너지 대여로 TRC-20 전송 비용 절감 |
+| TON | [ton.gtokentool.com](https://ton.gtokentool.com/ko?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-ton) | **Jetton 발행과 STON.fi 풀**, 대량 전송 지원 |
 
 ## 지원 체인
 
@@ -100,6 +104,35 @@ Solana, Sui, Tron, TON은 각각 별도 사이트와 도구 세트를 운영하�
 2. **체인과 토큰 유형 선택** — 표준, 세금, 홀더 리워드, 복리 등
 3. **파라미터 입력 후 배포** — 서명 전에 수수료 확인. 배포 실패 시 과금되지 않습니다
 
+## 수수료
+
+플랫폼 수수료는 체인과 템플릿에 따라 발행 페이지에 실시간으로 표시되며, 지갑 연결 전과 서명 전에 확인할 수 있습니다. 네트워크 가스는 별도입니다. 대량·락업·거래량 도구의 규칙은 [수수료 안내](https://docs.gtokentool.com/fu-wu-fei-yong?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=fees)에 정리되어 있습니다.
+
+## 자주 묻는 질문
+
+**코딩 없이 토큰을 만들 수 있나요?**
+
+네. 지갑을 연결하고 체인과 템플릿을 고른 뒤 이름과 공급량을 입력하면 됩니다.
+
+**비용은 얼마인가요?**
+
+플랫폼 수수료는 체인과 템플릿마다 다르며 발행 페이지에 표시됩니다. 네트워크 가스는 별도입니다.
+
+**토큰 생성과 거래소 상장은 같은 건가요?**
+
+아니요. 생성은 컨트랙트 배포일 뿐이고, 거래하려면 직접 풀을 만들고 유동성을 추가해야 합니다.
+
+**발행 후 이름이나 아이콘을 바꿀 수 있나요?**
+
+이름·심볼·아이콘은 토큰 콘솔에서 바꿀 수 있습니다. 세금과 보상 파라미터는 대부분 배포 시 확정됩니다.
+
+**컨트랙트 소스는 어디서 볼 수 있나요?**
+
+[contract 저장소](https://github.com/GTokenTool/GTokenTool-Contract)에 Solidity 소스가 공개되어 있습니다.
+
+**토큰이 잠겨 있으면 어떻게 하나요?**
+
+락업은 본인의 토큰과 LP에만 적용되며 해제 시각은 온체인에 기록됩니다. [락업 도구](https://www.gtokentool.com/ko/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)에서 상태를 확인하세요.
 ## 문서
 
 - [사용 가이드](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — 도구별 단계 안내

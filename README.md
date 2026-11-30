@@ -11,16 +11,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gtokentool.com/en/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-launch"><strong>Launch a token →</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.gtokentool.com/en?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-tools"><strong>Browse all tools →</strong></a>
-</p>
-
-
-
-
-
-<p align="center">
   <b>English</b> · <a href="docs/lang/README.zh-CN.md">简体中文</a> · <a href="docs/lang/README.zh-TW.md">繁體中文</a> · <a href="docs/lang/README.ja.md">日本語</a> · <a href="docs/lang/README.ko.md">한국어</a> · <a href="docs/lang/README.vi.md">Tiếng Việt</a><br>
   <a href="docs/lang/README.id.md">Bahasa Indonesia</a> · <a href="docs/lang/README.es.md">Español</a> · <a href="docs/lang/README.pt-BR.md">Português</a> · <a href="docs/lang/README.ru.md">Русский</a> · <a href="docs/lang/README.ar.md">العربية</a> · <a href="docs/lang/README.fr.md">Français</a><br>
   <a href="docs/lang/README.de.md">Deutsch</a> · <a href="docs/lang/README.tr.md">Türkçe</a> · <a href="docs/lang/README.it.md">Italiano</a> · <a href="docs/lang/README.nl.md">Nederlands</a> · <a href="docs/lang/README.hi.md">हिन्दी</a>
@@ -31,6 +21,16 @@
 ## What it does
 
 GTokenTool is a no-code platform for launching and running tokens on multiple chains. Connect a wallet, pick a chain and a token type, and deploy in minutes; then use the same account to add and lock liquidity, airdrop to many wallets, run presales and staking, and manage trading volume or copy trade. It covers 13 EVM chains plus Solana, Sui, Tron and TON.
+
+## Quick start
+
+| Chain | Site | Strength |
+| --- | --- | --- |
+| EVM (13 chains incl. BNB Chain, Ethereum, Base, Arbitrum) | [gtokentool.com](https://www.gtokentool.com/en?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-evm) | **13 EVM chains in one place**: launch, pools, locks, batch and presales from one account |
+| Solana | [sol.gtokentool.com](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sol) | **Widest coverage**: Pump bundle launches, copy-sell bots, targeted buys, volume bots and more |
+| Sui | [sui.gtokentool.com](https://sui.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sui) | **Cetus pools with LP locking**, plus batch tools and a volume bot |
+| Tron | [tron.gtokentool.com](https://tron.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-tron) | **Batch sends and sweeps**, plus energy rental to keep TRC-20 transfers cheap |
+| TON | [ton.gtokentool.com](https://ton.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-ton) | **Jetton launch and STON.fi pools**, plus batch sends |
 
 ## Chains
 
@@ -93,6 +93,35 @@ Solana, Sui, Tron and TON each run on their own site with their own tool set, an
 2. **Pick a chain and a token type** — standard, tax, holder-rewards, compounding and more
 3. **Set the parameters and deploy** — confirm the fee before signing; failed deployments are not charged
 
+## Fees
+
+Platform fees are quoted per chain and template on the launch page before you connect a wallet, and again before signing. Network gas is separate. Rules for batch, lock and volume tools are in the [fee guide](https://docs.gtokentool.com/fu-wu-fei-yong?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=fees).
+
+## FAQ
+
+**Do I need to code to launch a token?**
+
+No. Connect a wallet, pick a chain and template, fill in name and supply, then confirm in your wallet.
+
+**How much does it cost?**
+
+The platform fee depends on the chain and template and is shown on the launch page; you also pay network gas.
+
+**Is creating a token the same as listing on an exchange?**
+
+No. Launching deploys a contract; trading requires you to add liquidity, and exchange listings are up to the exchange.
+
+**Can I change the name or logo later?**
+
+Yes for name, symbol and logo in the token console. Tax and reward parameters are fixed at deploy for most templates.
+
+**Where is the contract source?**
+
+The [contract repo](https://github.com/GTokenTool/GTokenTool-Contract) publishes the Solidity contracts; deployed addresses can be checked on the block explorer.
+
+**My tokens are locked — what now?**
+
+Locks only apply to your own tokens and LP. The unlock time is on-chain and the [lock tool](https://www.gtokentool.com/en/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) shows the current status.
 ## Docs
 
 - [Documentation](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — step-by-step guides for every tool

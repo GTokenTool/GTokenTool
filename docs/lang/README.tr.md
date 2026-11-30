@@ -8,12 +8,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gtokentool.com/tr/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-launch"><strong>Token oluştur →</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.gtokentool.com/tr?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-tools"><strong>Tüm araçları gör →</strong></a>
-</p>
-
-<p align="center">
   <a href="../README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
@@ -38,6 +32,16 @@
 ## Ne yapar
 
 GTokenTool, kod yazmadan token çıkarıp yönetebileceğin bir platformdur. Cüzdanını bağla, zinciri ve token tipini seç, dakikalar içinde deploy et; aynı hesapla likidite ekleyip kilitleyebilir, çok sayıda cüzdana airdrop atabilir, presale ve staking yürütebilir, hacim veya copy trading yönetebilirsin. 13 EVM zinciri ile Solana, Sui, Tron ve TON desteklenir.
+
+## Hızlı başlangıç
+
+| Zincir | Site | Güçlü yön |
+| --- | --- | --- |
+| EVM (BNB Chain, Ethereum, Base, Arbitrum dahil 13 zincir) | [gtokentool.com](https://www.gtokentool.com/tr?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-evm) | **13 EVM zinciri tek yerde**: çıkış, havuz, kilit, toplu gönderim ve presale tek hesapla |
+| Solana | [sol.gtokentool.com](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sol) | **En geniş kapsam**: Pump bundle çıkışları, copy-sell botları, hedefli alımlar, hacim botları ve daha fazlası |
+| Sui | [sui.gtokentool.com](https://sui.gtokentool.com/tr?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sui) | **Cetus havuzları ve LP kilidi**, ayrıca toplu araçlar ve hacim botu |
+| Tron | [tron.gtokentool.com](https://tron.gtokentool.com/tr?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-tron) | **Toplu gönderim ve toplama**, TRC-20 transferlerini ucuzlatan enerji kiralama |
+| TON | [ton.gtokentool.com](https://ton.gtokentool.com/tr?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-ton) | **Jetton çıkışı ve STON.fi havuzları**, ayrıca toplu gönderim |
 
 ## Zincirler
 
@@ -100,6 +104,35 @@ Solana, Sui, Tron ve TON kendi sitesi ve kendi araç setiyle çalışır; en kap
 2. **Zincir ve token tipini seç** — standart, vergili, holder ödüllü, bileşik faiz ve daha fazlası
 3. **Parametreleri gir ve deploy et** — ücreti imzadan önce onayla; başarısız deploy ücretlendirilmez
 
+## Ücretler
+
+Platform ücreti zincir ve şablona göre çıkış sayfasında gösterilir; cüzdan bağlamadan önce ve imzadan önce tekrar görürsünüz. Ağ gas ücreti ayrıdır. Toplu, kilit ve hacim araçlarının kuralları [ücret rehberinde](https://docs.gtokentool.com/fu-wu-fei-yong?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=fees).
+
+## Sık sorulan sorular
+
+**Token çıkarmak için kod bilmem gerekiyor mu?**
+
+Hayır. Cüzdanı bağla, zincir ve şablonu seç, ad ve arzı gir, onayla.
+
+**Ne kadar tutar?**
+
+Platform ücreti zincire ve şablona göre değişir ve çıkış sayfasında gösterilir; ağ gas ücreti ayrıdır.
+
+**Token oluşturmak borsaya kote olmak mı?**
+
+Hayır. Çıkış yalnızca kontratı yayınlar; işlem için havuz açıp likidite eklemek gerekir, kotasyon borsaya bağlıdır.
+
+**Sonradan ad veya logoyu değiştirebilir miyim?**
+
+Ad, sembol ve logoyu token konsolundan değiştirebilirsiniz. Vergi ve ödül parametreleri çoğu şablonda çıkışta sabitlenir.
+
+**Kontrat kaynak kodu nerede?**
+
+[contract deposu](https://github.com/GTokenTool/GTokenTool-Contract) Solidity kontratlarını yayınlar; adresler explorer’da doğrulanabilir.
+
+**Tokenlarım kilitli, ne yapmalıyım?**
+
+Kilitler yalnızca kendi tokenlarınız ve LP için geçerlidir. Açılış zamanı zincir üstünde; [kilit aracı](https://www.gtokentool.com/tr/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) durumu gösterir.
 ## Dokümantasyon
 
 - [Kılavuzlar](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — her araç için adım adım

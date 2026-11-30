@@ -8,12 +8,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gtokentool.com/zh-TW/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-launch"><strong>一鍵發幣 →</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.gtokentool.com/zh-TW?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-tools"><strong>瀏覽全部工具 →</strong></a>
-</p>
-
-<p align="center">
   <a href="../README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <b>繁體中文</b> ·
@@ -38,6 +32,16 @@
 ## 它是做什麼的
 
 GTokenTool 是一個免寫程式的代幣發行與營運平台。連接錢包、選擇鏈與代幣類型，幾分鐘內完成部署；同一個帳號還能添加與鎖定流動性、向多個錢包空投、發起預售與質押，以及管理市值與跟單。覆蓋 13 條 EVM 鏈，外加 Solana、Sui、Tron 與 TON。
+
+## 快速入口
+
+| 鏈 | 站點 | 核心優勢 |
+| --- | --- | --- |
+| EVM（BNB Chain、Ethereum、Base、Arbitrum 等 13 條） | [gtokentool.com](https://www.gtokentool.com/zh-TW?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-evm) | **13 條 EVM 一站打通**：發幣、建池、鎖倉、批次、預售等全部同帳號完成 |
+| Solana | [sol.gtokentool.com](https://sol.gtokentool.com/zh-TW?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sol) | **覆蓋最全**：Pump 綑綁發幣、跟賣機器人、定向買入、市值機器人等 |
+| Sui | [sui.gtokentool.com](https://sui.gtokentool.com/zh-TW?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sui) | **Cetus 建池並鎖 LP**，另有批次工具、市值機器人等 |
+| Tron | [tron.gtokentool.com](https://tron.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-tron) | **批次發送與歸集**，另有能量租用讓 TRC-20 轉帳更省等 |
+| TON | [ton.gtokentool.com](https://ton.gtokentool.com/zh-TW?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-ton) | **Jetton 發幣 + STON.fi 建池**，另有批次發送等 |
 
 ## 支援的鏈
 
@@ -100,6 +104,35 @@ Solana、Sui、Tron、TON 各自有獨立網站與工具集，其中 Solana 覆�
 2. **選擇鏈與代幣類型** —— 標準幣、稅制幣、持幣分紅、複利等
 3. **填寫參數並部署** —— 簽名前確認費用；部署失敗不收費
 
+## 服務費用
+
+平台服務費按「鏈 × 代幣範本」在發幣頁即時顯示，連接錢包前就能看到，簽名前可再確認；鏈上 gas 另計。批次、鎖倉與市值等工具的費用規則見[服務費用說明](https://docs.gtokentool.com/fu-wu-fei-yong?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=fees)。
+
+## 常見問題
+
+**不會寫程式也能發幣嗎？**
+
+可以。連接錢包、選鏈與範本、填名稱與總量，然後在錢包裡確認部署即可。
+
+**發一個幣要多少錢？**
+
+平台服務費隨鏈與範本不同，發幣頁會即時報價；另外需自行支付所在鏈的 gas。
+
+**建立代幣和「上交易所」是一回事嗎？**
+
+不是。發幣只是把合約部署到鏈上；能不能交易要看自己建池加流動性，是否上交易所由交易所決定。
+
+**發完之後還能改名字或圖示嗎？**
+
+名稱、代號與圖示可在代幣管理更新；稅率、分紅等參數多數在部署時確定。
+
+**合約原始碼在哪裡能看到？**
+
+[contract 倉庫](https://github.com/GTokenTool/GTokenTool-Contract) 公開了平台在用的 Solidity 合約，部署後也可在區塊瀏覽器核對。
+
+**代幣被鎖住了怎麼辦？**
+
+鎖倉只作用於你自己的代幣與 LP，解鎖時間寫在鏈上；[鎖倉工具](https://www.gtokentool.com/zh-TW/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) 可查目前狀態。
 ## 文件
 
 - [使用教學](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) —— 每個工具的步驟指南

@@ -8,12 +8,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gtokentool.com/id/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-launch"><strong>Buat token →</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.gtokentool.com/id?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-tools"><strong>Lihat semua alat →</strong></a>
-</p>
-
-<p align="center">
   <a href="../README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
@@ -38,6 +32,16 @@
 ## Apa fungsinya
 
 GTokenTool adalah platform tanpa koding untuk meluncurkan dan menjalankan token. Hubungkan wallet, pilih jaringan dan jenis token, lalu deploy dalam beberapa menit; dengan akun yang sama Anda bisa menambah dan mengunci likuiditas, mengirim airdrop ke banyak wallet, menjalankan presale dan staking, serta mengelola volume atau copy trading. Mencakup 13 jaringan EVM plus Solana, Sui, Tron, dan TON.
+
+## Akses cepat
+
+| Jaringan | Situs | Keunggulan |
+| --- | --- | --- |
+| EVM (13 jaringan termasuk BNB Chain, Ethereum, Base, Arbitrum) | [gtokentool.com](https://www.gtokentool.com/id?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-evm) | **13 jaringan EVM dalam satu tempat**: peluncuran, pool, kunci, kirim massal dan presale dengan satu akun |
+| Solana | [sol.gtokentool.com](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sol) | **Cakupan terluas**: peluncuran bundle di Pump, bot copy-sell, beli bertarget, bot volume dan lainnya |
+| Sui | [sui.gtokentool.com](https://sui.gtokentool.com/id?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sui) | **Pool Cetus dengan kunci LP**, plus alat massal dan bot volume |
+| Tron | [tron.gtokentool.com](https://tron.gtokentool.com/id?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-tron) | **Kirim massal dan kumpulkan**, plus sewa energy agar transfer TRC-20 lebih murah |
+| TON | [ton.gtokentool.com](https://ton.gtokentool.com/id?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-ton) | **Peluncuran Jetton dan pool STON.fi**, plus kirim massal |
 
 ## Jaringan
 
@@ -100,6 +104,35 @@ Solana, Sui, Tron, dan TON punya situs dan set alat sendiri, dan Solana paling l
 2. **Pilih jaringan dan jenis token** — standar, pajak, reward holder, bunga majemuk, dan lainnya
 3. **Isi parameter dan deploy** — konfirmasi biaya sebelum tanda tangan; deploy gagal tidak dikenakan biaya
 
+## Biaya
+
+Biaya platform ditampilkan per jaringan dan template di halaman peluncuran, sebelum wallet terhubung dan sebelum tanda tangan. Gas jaringan terpisah. Aturan alat massal, kunci dan volume ada di [panduan biaya](https://docs.gtokentool.com/fu-wu-fei-yong?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=fees).
+
+## Pertanyaan umum
+
+**Perlu bisa coding untuk meluncurkan token?**
+
+Tidak. Hubungkan wallet, pilih jaringan dan template, isi nama dan supply, lalu konfirmasi.
+
+**Berapa biayanya?**
+
+Biaya platform berbeda per jaringan dan template dan tampil di halaman peluncuran; gas jaringan terpisah.
+
+**Membuat token sama dengan listing di exchange?**
+
+Bukan. Peluncuran hanya men-deploy kontrak; untuk trading perlu membuat pool dan menambah likuiditas, listing ditentukan exchange.
+
+**Bisakah nama atau logo diubah setelahnya?**
+
+Bisa, nama, simbol dan logo di konsol token. Pajak dan reward pada sebagian besar template terkunci saat deploy.
+
+**Di mana source kontraknya?**
+
+[Repo kontrak](https://github.com/GTokenTool/GTokenTool-Contract) mempublikasikan kontrak Solidity; alamat bisa dicek di explorer.
+
+**Token saya terkunci, bagaimana?**
+
+Kunci hanya berlaku untuk token dan LP milik Anda. Waktu buka tercatat on-chain, [alat kunci](https://www.gtokentool.com/id/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) menampilkan status.
 ## Dokumentasi
 
 - [Panduan](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — langkah demi langkah untuk tiap alat

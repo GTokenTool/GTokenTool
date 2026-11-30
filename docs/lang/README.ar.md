@@ -8,12 +8,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gtokentool.com/ar/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-launch"><strong>أنشئ رمزاً ←</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.gtokentool.com/ar?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-tools"><strong>كل الأدوات ←</strong></a>
-</p>
-
-<p align="center">
   <a href="../README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
@@ -38,6 +32,16 @@
 ## ماذا تفعل المنصة
 
 ‏GTokenTool منصة بدون برمجة لإطلاق الرموز وتشغيلها. اربط محفظتك، اختر الشبكة ونوع الرمز، وانشر في دقائق؛ ومن الحساب نفسه تضيف السيولة وتقفلها، وترسل إيردروب إلى محافظ كثيرة، وتدير البيع المسبق والتستيك، وتتحكم في الحجم أو نسخ التداول. تغطي 13 شبكة EVM إضافة إلى Solana وSui وTron وTON.
+
+## وصول سريع
+
+| الشبكة | الموقع | الميزة الأقوى |
+| --- | --- | --- |
+| EVM (13 شبكة تشمل BNB Chain وEthereum وBase وArbitrum) | [gtokentool.com](https://www.gtokentool.com/ar?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-evm) | **13 شبكة EVM في مكان واحد**: إطلاق، مجمعات، أقفال، إرسال جماعي وبيع مسبق بحساب واحد |
+| Solana | [sol.gtokentool.com](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sol) | **أوسع تغطية**: إطلاق بحزم على Pump، بوتات نسخ البيع، شراء موجَّه، بوتات حجم وغيرها |
+| Sui | [sui.gtokentool.com](https://sui.gtokentool.com/ar?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sui) | **مجمعات Cetus مع قفل LP**، إضافة إلى الأدوات الجماعية وبوت الحجم |
+| Tron | [tron.gtokentool.com](https://tron.gtokentool.com/ar?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-tron) | **إرسال جماعي وتجميع**، مع استئجار الطاقة لخفض كلفة تحويلات TRC-20 |
+| TON | [ton.gtokentool.com](https://ton.gtokentool.com/ar?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-ton) | **إطلاق Jetton ومجمعات STON.fi**، مع الإرسال الجماعي |
 
 ## الشبكات المدعومة
 
@@ -100,6 +104,35 @@
 2. **اختر الشبكة ونوع الرمز** — قياسي، ضريبي، مكافآت الحائزين، فائدة مركبة وغيرها
 3. **أدخل المعطيات وانشر** — أكّد الرسوم قبل التوقيع؛ النشر الفاشل لا يُحتسب
 
+## الرسوم
+
+تُعرض رسوم المنصة حسب الشبكة والقالب على صفحة الإطلاق قبل ربط المحفظة وقبل التوقيع. غاز الشبكة منفصل. قواعد الأدوات الجماعية والأقفال والحجم في [دليل الرسوم](https://docs.gtokentool.com/fu-wu-fei-yong?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=fees).
+
+## الأسئلة الشائعة
+
+**هل أحتاج إلى برمجة لإطلاق رمز؟**
+
+لا. اربط المحفظة، اختر الشبكة والقالب، أدخل الاسم والمعروض ثم أكّد.
+
+**كم تبلغ التكلفة؟**
+
+تختلف رسوم المنصة حسب الشبكة والقالب وتظهر على صفحة الإطلاق؛ غاز الشبكة منفصل.
+
+**هل إنشاء رمز مثل الإدراج في منصة تداول؟**
+
+لا. الإطلاق ينشر العقد فقط؛ للتداول تحتاج إنشاء مجمع وإضافة سيولة، والإدراج تقرره المنصة.
+
+**هل يمكن تغيير الاسم أو الشعار لاحقاً؟**
+
+نعم، الاسم والرمز والشعار من لوحة الرمز. الضرائب والمكافآت تُثبَّت عند النشر في معظم القوالب.
+
+**أين كود العقد؟**
+
+[مستودع العقود](https://github.com/GTokenTool/GTokenTool-Contract) ينشر عقود Solidity؛ ويمكن التحقق من العناوين في المستكشف.
+
+**رموزي مقفلة، ماذا أفعل؟**
+
+الأقفال تخص رموزك وLP فقط. وقت الفتح مسجّل على السلسلة و[أداة القفل](https://www.gtokentool.com/ar/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) تعرض الحالة.
 ## التوثيق
 
 - [الأدلة](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — خطوة بخطوة لكل أداة
