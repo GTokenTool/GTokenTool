@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/banner-small.png" alt="GTokenTool" width="340">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-a-dark.png">
+    <img src="./assets/logo-a.png" alt="GTokenTool" width="320">
+  </picture>
 </p>
 
 <p align="center">
