@@ -1,16 +1,20 @@
 <p align="center">
-  <img src="../../assets/banner.png" alt="GTokenTool" width="100%">
-</p>
-
-<h1 align="center">GTokenTool</h1>
-
-<p align="center">
-  マルチチェーンのトークン発行・運用ツール。<br>
-  <sub>コード不要。ウォレットを接続して数分でデプロイできます。</sub>
+  <img src="../../assets/logo-b.png" alt="GTokenTool" width="120">
 </p>
 
 <p align="center">
-  <a href="../../README.md">English</a> ·
+  <strong>マルチチェーンのトークン発行・管理ツールキット。</strong><br>
+  <sub>コードを書かずに、ウォレットを接続して数分でデプロイできます。</sub>
+</p>
+
+<p align="center">
+  <a href="https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-launch"><strong>トークンを作成 →</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.gtokentool.com/ja?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-tools"><strong>すべてのツールを見る →</strong></a>
+</p>
+
+<p align="center">
+  <a href="../README.md">English</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
   <b>日本語</b> ·
@@ -29,62 +33,88 @@
   <a href="README.hi.md">हिन्दी</a>
 </p>
 
-**[BNB Chain でトークンを発行 →](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme)** &nbsp;·&nbsp;
-**[Solana でトークンを発行 →](https://sol.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme)** &nbsp;·&nbsp;
-**[すべてのツール →](https://www.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme)**
+---
 
-## 機能
+## 概要
 
-- **トークン発行** — 標準、税制、保有者報酬、複利、ERC-314 などのタイプを複数チェーンで
-- **流動性管理** — V2 DEX でのプール作成、流動性の追加・削除
-- **トークンロックと LP ロック** — 解除日時はオンチェーンで確認できます
-- **一括送金とエアドロップ** — 1 回のトランザクションで数百アドレスへ送金
-- **プレセール、IDO、ステーキング** — プレセール管理、IDO ページ、ステーキングプール
-- **出来高ボットとコピートレード** — 出来高の管理、対象ウォレットのコピー
-- **保有者スナップショットとトークン管理** — 保有者一覧の出力、設定変更、権限の取り消し
-- **AI Skills** — AI アシスタントからオンチェーンツールを直接呼び出し
+GTokenTool はコード不要でトークンの発行と運用ができるプラットフォームです。ウォレットを接続し、チェーンとトークンの種類を選ぶだけで数分でデプロイ。同じアカウントで流動性の追加とロック、複数ウォレットへのエアドロップ、プレセールやステーキングの運用、出来高管理やコピートレードまで行えます。13 の EVM チェーンに加え、Solana、Sui、Tron、TON に対応しています。
 
 ## 対応チェーン
 
-| ネットワーク | 種類 | 備考 |
-| --- | --- | --- |
-| BNB Chain | EVM | メインネット。会員機能と内盤ツールはメインネットのみ |
-| Ethereum | EVM | ERC-20 / ERC-721 |
-| Base | EVM | ERC-20 |
-| Arbitrum One | EVM | ERC-20 と流動性ツール |
-| Polygon | EVM | トークン発行と流動性ツール |
-| opBNB | EVM | トークン発行と流動性ツール |
-| Core | EVM | トークン発行と流動性ツール |
-| X Layer | EVM | トークン発行と流動性ツール |
-| Conflux eSpace | EVM | トークン発行と流動性ツール |
-| ApeChain | EVM | トークン発行と流動性ツール |
-| Morph | EVM | トークン発行と流動性ツール |
-| Robinhood Chain | EVM | トークン発行と流動性ツール |
-| ARC | EVM | トークン発行と流動性ツール |
-| Solana | SVM | 専用サイト：[sol.gtokentool.com](https://sol.gtokentool.com/) |
-| Sui | Move | トークン作成、一括送金、出来高ツール |
-| Tron | TVM | トークン作成、一括ツール、出来高ツール |
-| TON | TVM | トークン作成と一括送金 |
+**EVM** — [BNB Chain](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-bnb-chain&chainId=56) · [Ethereum](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-ethereum&chainId=1) · [Base](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-base&chainId=8453) · [Arbitrum One](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-arbitrum&chainId=42161) · [Polygon](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-polygon&chainId=137) · [opBNB](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-opbnb&chainId=204) · [Core](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-core&chainId=1116) · [X Layer](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-xlayer&chainId=196) · [Conflux eSpace](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-conflux&chainId=1030) · [ApeChain](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-apechain&chainId=33139) · [Morph](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-morph&chainId=2818) · [Robinhood Chain](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-robinhood&chainId=4663) · [ARC](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-arc&chainId=5042)
 
-一部の一括ツールは BNB Chain と Solana のみ対応しています。未対応のチェーンでも画面は閲覧できますが、書き込み操作は無効になり切り替えを促します。
+**非 EVM** — [Solana](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=solana) · [Sui](https://sui.gtokentool.com/ja?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui) · [Tron](https://tron.gtokentool.com/ja?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron) · [TON](https://ton.gtokentool.com/ja?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton)
 
-## はじめかた
+> チェーンによって使えるツールは異なります。メンバーシップと内盤（ボンディングカーブ）ツールは BNB Chain メインネットのみ、一部の一括送金ツールは BNB Chain と Solana のみで提供されます。未対応チェーンでもページは閲覧できますが、書き込み操作は無効になり、切り替えを促すメッセージが表示されます。
 
-1. **ウォレットを接続** — MetaMask、OKX Wallet、TokenPocket、モバイルウォレットのブラウザ
-2. **チェーンとトークンタイプを選択** — 標準、税制、保有者報酬、複利など
-3. **パラメータを入力してデプロイ** — 署名前に手数料が表示され、失敗時は課金されません
+## チェーン別のツール
+
+Solana、Sui、Tron、TON はそれぞれ専用サイトと独自のツール群を持ち、Solana が最も充実しています。BNB Chain は EVM ツール一式を提供し、他の EVM チェーンは発行・流動性・ロックなどの主要ツールをカバーします。
+
+### Solana
+
+- **トークン作成** — 標準 SPL、取引税付き Token-2022、ホルダー還元トークン。バニティアドレスの生成、供給量とメタデータを引き継いだクローン作成にも対応。 [トークン作成](https://sol.gtokentool.com/Token/createToken?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-token-create) · [バニティアドレス](https://sol.gtokentool.com/walletManagement/LiangHao?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-vanity) · [クローン作成](https://sol.gtokentool.com/Token/cloneToken?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-clone)
+- **トークン管理** — 名称・シンボル・アイコン URI の更新、追加発行、ミント/フリーズ権限の放棄、アカウント凍結、バーン、Token-2022 手数料の引き出し、ホルダースナップショットの書き出し、リスクスキャン。 [トークンコンソール](https://sol.gtokentool.com/Token/management?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-console) · [ホルダースナップショット](https://sol.gtokentool.com/Token/Snapshot?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-snapshot) · [リスクスキャン](https://sol.gtokentool.com/Token/audit?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-audit)
+- **流動性とロック** — プール作成、流動性の削除・一括削除、LP バーン、トークンまたは LP のロック。解除時刻はオンチェーンで確認できます。 [プール作成](https://sol.gtokentool.com/liquidityManagement/CreatePool?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-create-pool) · [流動性削除](https://sol.gtokentool.com/liquidityManagement/remove?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-remove-liquidity) · [トークンロック](https://sol.gtokentool.com/locks/createLock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-lock)
+- **一括送金** — 複数ウォレットへの送金、ウォレット間の一括送金、多数から 1 つへの集約、ウォレットの一括生成、新ウォレットへの資産移行。 [一括送金](https://sol.gtokentool.com/batchTool/batchTransfer?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-batch-transfer) · [集約](https://sol.gtokentool.com/batchTool/gather?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-sweep) · [ウォレット一括生成](https://sol.gtokentool.com/walletManagement/batchCreateWallet?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-batch-wallets) · [資産移行](https://sol.gtokentool.com/walletManagement/migrateAssets?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-migrate-assets)
+- **プレセール** — 専用ページ付きの IDO を開始。購入者はページから参加し、終了後にトークンを受け取ります。 [IDO](https://sol.gtokentool.com/ido?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-ido)
+- **配布ツール** — 指定ウォレットへトークンを送るターゲット買い、アドレスの自動フリーズとクイックフリーズ、対象トークンの買いを追いかけて設定ルールで売るコピーセル bot。 [ターゲット買い](https://sol.gtokentool.com/market/buyToDesignatedAddress?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-target-buy) · [自動フリーズ](https://sol.gtokentool.com/market/autoFreeze?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-auto-freeze) · [コピーセル bot](https://sol.gtokentool.com/market/followUpSell?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-copy-sell)
+- **出来高ツール** — Raydium、Pump.fun、Jup、Letsbonk の出来高 bot。サンドイッチ対策の出来高、自動売却、マルチスレッド売りも利用できます。 [出来高 bot](https://sol.gtokentool.com/market/jupMarket?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-volume)
+- **Pump と Letsbonk** — バンドル発行＋購入、ワンクリック売買、新規アドレス購入、マイクロトレード、移行＋購入。 [バンドル発行](https://sol.gtokentool.com/pump/bundle?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-pump-bundle) · [購入](https://sol.gtokentool.com/pump/pumpBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-pump-buy) · [売却](https://sol.gtokentool.com/pump/pumpSell?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-pump-sell) · [移行＋購入](https://sol.gtokentool.com/pump/pumpMigrationAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-pump-migrate)
+
+### EVM ネットワーク — 13 チェーン
+
+- **トークン作成** — 標準、税制、ホルダー還元、複利、ERC-314 の各タイプ。タイプごとに専用の入力フォームがあり、署名前に手数料が表示されます。 [トークン作成](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=token-creator)
+- **流動性** — 同じトランザクションでの初回購入付きプール作成、主要 V2/V3 DEX での追加・削除、ステーブルプールでのステーブルコイン交換。 [プール作成](https://www.gtokentool.com/ja/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=liquidity-first-buy) · [流動性削除](https://www.gtokentool.com/ja/addliquidity?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=add-remove-liquidity) · [ステーブルコイン交換](https://www.gtokentool.com/ja/stableSwap?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=stablecoin-swap)
+- **ロック** — 自分のトークンまたは LP をロック。解除時刻はオンチェーンに記録され、誰でも検証できます。 [トークンロック](https://www.gtokentool.com/ja/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=token-lock) · [LP ロック](https://www.gtokentool.com/ja/lplock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=lp-lock)
+- **一括送金** — CSV インポートで数百ウォレットへ一括送金、NFT の一括送信、複数ウォレットによる同一ブロック購入（バンドル）。 [一括送金](https://www.gtokentool.com/ja/sendertoken?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=multisender) · [NFT 一括送信](https://www.gtokentool.com/ja/sendernft?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=batch-nfts) · [同一ブロックバンドル](https://www.gtokentool.com/ja/bundle?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=same-block-bundle)
+- **トークン管理** — 名称・シンボル・SNS 情報の編集、ミント/フリーズ権限の放棄、ホルダースナップショットの書き出し、送金ごとにホルダーを自動で増やす機能。 [トークンコンソール](https://www.gtokentool.com/ja/managetokens?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=token-console) · [ホルダースナップショット](https://www.gtokentool.com/ja/fwlist?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=holder-snapshot) · [ホルダー増加](https://www.gtokentool.com/ja/increaseAddr?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=grow-holders)
+- **プレセールとステーキング** — 専用ページと進捗バー付きの IDO、プレセール一覧、ステーキングプールと NFT ステーキング。 [IDO](https://www.gtokentool.com/ja/idov2?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ido) · [IDO 一覧](https://www.gtokentool.com/ja/idov2/list?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ido-list) · [ステーキング](https://www.gtokentool.com/ja/mining?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=staking) · [NFT ステーキング](https://www.gtokentool.com/ja/pledgeNFT?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=nft-staking)
+- **トレードツール** — スケジュールで約定する出来高 bot、対象ウォレットを追うコピートレード、BNB Chain 上の Flap / Four 内盤発行。 [出来高 bot](https://www.gtokentool.com/ja/bot?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=volume-bots) · [Flap](https://www.gtokentool.com/ja/flap?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=flap) · [Four](https://www.gtokentool.com/ja/FourSell?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=four)
+- **NFT とインスクリプション** — NFT コレクションのデプロイ、一括ミント、オンチェーンインスクリプション。 [NFT 作成](https://www.gtokentool.com/ja/nft?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=nft-creator) · [インスクリプション](https://www.gtokentool.com/ja/createInscription?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=inscriptions)
+
+### Sui
+
+- **トークン作成** — Sui コインの作成、追加発行、名称・シンボル・アイコンの更新、バーン、アドレスのブロックと解除。 [トークン作成](https://sui.gtokentool.com/ja/Token/createToken?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-create) · [追加発行](https://sui.gtokentool.com/ja/Token/mint?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-mint) · [バーン](https://sui.gtokentool.com/ja/Token/burn?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-burn) · [アドレスブロック](https://sui.gtokentool.com/ja/Token/block?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-block)
+- **流動性** — Cetus でのプール作成、流動性の追加、削除。 [プール作成](https://sui.gtokentool.com/ja/LiquidityManagement/createPool?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-create-pool) · [流動性追加](https://sui.gtokentool.com/ja/LiquidityManagement/addLiquidity?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-add-liquidity) · [流動性削除](https://sui.gtokentool.com/ja/LiquidityManagement/removeLiquidity?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-remove-liquidity)
+- **一括送金** — 一括送金、多対一の集約、リレー送金、ウォレットの一括生成。 [一括送金](https://sui.gtokentool.com/ja/batchTool/batchTransfer/Token?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-batch-transfer) · [集約](https://sui.gtokentool.com/ja/batchTool/batchTransfer/manyToOne?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-sweep) · [リレー送金](https://sui.gtokentool.com/ja/batchTool/batchTransfer/relay?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-relay) · [ウォレット一括生成](https://sui.gtokentool.com/ja/walletManagement/batchCreateWallet?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-batch-wallets)
+- **出来高 bot** — 選択したウォレットから一定間隔で売買します。 [出来高 bot](https://sui.gtokentool.com/ja/market?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-volume)
+
+### Tron
+
+- **トークン作成** — TRC-20 トークンを作成し、ソースコードを公開して保有者が検証できるようにします。 [トークン作成](https://tron.gtokentool.com/ja/createToken?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron-create)
+- **一括送金** — 一括送金と、複数ウォレットから 1 つへの集約。 [一括送金](https://tron.gtokentool.com/ja/batchSender?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron-batch-send) · [集約](https://tron.gtokentool.com/ja/collect?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron-collect)
+- **ウォレットと手数料** — ウォレットの一括生成と、エネルギー租用。TRX を直接支払うより送金コストを抑えられます。 [ウォレット一括生成](https://tron.gtokentool.com/ja/wallet?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron-wallets) · [エネルギー租用](https://tron.gtokentool.com/ja/energy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron-energy)
+
+### TON
+
+- **トークン作成** — Jetton を作成し、その後も管理できます。 [トークン作成](https://ton.gtokentool.com/ja/create?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-create) · [トークンコンソール](https://ton.gtokentool.com/ja/management?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-console)
+- **一括送金** — 一括送金、ウォレットの一括生成、多ウォレットからの集約。 [一括送金](https://ton.gtokentool.com/ja/send?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-multisender) · [ウォレット一括生成](https://ton.gtokentool.com/ja/send?tab=2&utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-batch-wallets) · [集約](https://ton.gtokentool.com/ja/collection?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-sweeper)
+- **流動性** — STON.fi でのプール作成、流動性の追加・削除、LP バーン。 [プール作成](https://ton.gtokentool.com/ja/fluidity/create?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-create-pool) · [流動性追加](https://ton.gtokentool.com/ja/fluidity/add?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-add-liquidity) · [流動性削除](https://ton.gtokentool.com/ja/fluidity/remove?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-remove-liquidity) · [LP バーン](https://ton.gtokentool.com/ja/fluidity/burn?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-burn-lp)
+
+## はじめ方
+
+1. **ウォレットを接続** — MetaMask、OKX Wallet、TokenPocket、またはモバイルウォレットのブラウザ
+2. **チェーンとトークンの種類を選択** — 標準、税制、ホルダー還元、複利など
+3. **パラメータを入力してデプロイ** — 署名前に手数料を確認。デプロイ失敗時は課金されません
 
 ## ドキュメント
 
-- [使い方ガイド](https://docs.gtokentool.com/)
-- [コントラクトのソース](https://github.com/Gtokentool/gtokentoolcontract)
-- [AI Skills](https://github.com/Gtokentool/gtokentool-ai-skills)
+- [使い方ガイド](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — ツールごとの手順
+- [コントラクトソース](https://github.com/GTokenTool/GTokenTool-Contract) — プラットフォームで使用中の Solidity コントラクト
+- [AI Skills](https://github.com/GTokenTool/GTokenTool-AI-Skills) — Binance Agentic Wallet 向け agent skills
 
 ## セキュリティ
 
-- コントラクトは社内でレビュー済みです。第三者監査レポートは提供していないため、公開ソースを基準にしてください
-- 脆弱性は [SECURITY.md](../../SECURITY.md) の非公開窓口から報告してください。公開 Issue に秘密鍵、シードフレーズ、API キーを書き込まないでください
+- コントラクトは社内レビュー済みです。第三者監査レポートは提供しておらず、公開ソースが最終的な判断基準です。
+- 脆弱性は [SECURITY.md](../../SECURITY.md) の非公開窓口から報告してください。公開 Issue に秘密鍵・シードフレーズ・API キーを貼らないでください。
+
+## コミュニティ
+
+[Telegram（中国語）](https://t.me/gtokentool?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=community-telegram-cn) · [Telegram（英語）](https://t.me/GToken_EN?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=community-telegram-en) · [X](https://x.com/gtokentool?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=community-x) · [YouTube](https://www.youtube.com/@GTokenTool?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=community-youtube)
 
 ---
 
-<sub>本ページは情報提供のみを目的としており、投資助言ではありません。トークンの発行と取引にはリスクが伴います。</sub>
+<p align="center">
+  <sub>本内容は情報提供のみを目的としており、投資助言ではありません。トークンの発行・取引にはリスクが伴います。</sub>
+</p>
