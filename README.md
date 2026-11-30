@@ -4,157 +4,120 @@
 
 <h1 align="center">GTokenTool</h1>
 
-<p align="center"><strong>多链代币发行与代币运营工具</strong><br>不用写代码，连上钱包几分钟发一个币。</p>
-
 <p align="center">
-  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=profile&utm_campaign=platform_intro"><img src="https://img.shields.io/badge/BNB_Chain-一键发币-F0B90B?style=for-the-badge&logo=binance&logoColor=white" alt="BNB Chain 一键发币"></a>
-  <a href="https://sol.gtokentool.com/?utm_source=github&utm_medium=profile&utm_campaign=platform_intro"><img src="https://img.shields.io/badge/Solana-一键发币-9945FF?style=for-the-badge&logo=solana&logoColor=white" alt="Solana 一键发币"></a>
-  <a href="https://www.gtokentool.com/?utm_source=github&utm_medium=profile&utm_campaign=platform_intro"><img src="https://img.shields.io/badge/全部工具-20%2B-181717?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="全部工具"></a>
+  Multi-chain token launch and operations toolkit.<br>
+  <sub>No code required — connect a wallet and deploy in minutes.</sub>
 </p>
 
 <p align="center">
-  <a href="https://docs.gtokentool.com/?utm_source=github&utm_medium=profile&utm_campaign=platform_intro">📘 使用教程</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Gtokentool/gtokentoolcontract">📄 合约源码</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Gtokentool/gtokentool-ai-skills">🤖 AI Skills</a>
+  <a href="#features">Features</a> ·
+  <a href="#chains">Chains</a> ·
+  <a href="#get-started">Get started</a> ·
+  <a href="#docs">Docs</a> ·
+  <a href="#security">Security</a>
 </p>
 
 ---
 
-## 产品界面
+**[Launch on BNB Chain →](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme)** &nbsp;·&nbsp;
+**[Launch on Solana →](https://sol.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme)** &nbsp;·&nbsp;
+**[All tools →](https://www.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme)**
 
 <p align="center">
-  <img src="./assets/screenshot-launch.png" alt="一键发币页面" width="32%">
-  <img src="./assets/screenshot-token.png" alt="代币管理页面" width="32%">
-  <img src="./assets/screenshot-liquidity.png" alt="流动性管理页面" width="32%">
+  <img src="./assets/screenshot-launch.png" alt="GTokenTool token creator" width="100%">
 </p>
 
-## 能做什么
+## Features
 
-| 能力 | 说明 |
-|---|---|
-| **多链创建代币** | 标准币、税制币、分红币、复利币、ERC-314 等类型，一条链一套参数 |
-| **添加和管理流动性** | 建池、加池、撤池，支持 PancakeSwap / Uniswap V2 等主流 DEX |
-| **代币锁与 LP 锁** | 锁自己的代币或 LP，解锁时间上链可查 |
-| **批量转账与空投** | 一次给上百个地址发币或发 NFT，支持快照后分发 |
-| **IDO 与质押挖矿** | 预售、IDO 页面、质押挖矿、NFT 质押 |
-| **市值机器人与跟单交易** | 按策略做成交量，跟单目标地址的买卖 |
-| **持币快照和代币管理** | 导出持有人名单、修改代币信息、权限控制 |
-| **AI Skills** | 让 AI 助手直接调用链上工具完成发币、查询等操作 |
+- **Token launch** — standard, tax, holder-rewards, compounding and ERC-314 types on multiple chains
+- **Liquidity management** — create, add and remove V2 liquidity on mainstream DEXes
+- **Token and LP locks** — unlock times are verifiable on-chain
+- **Batch transfers and airdrops** — send tokens or NFTs to hundreds of addresses per transaction
+- **Presales, IDOs and staking** — launch pages, presale management, staking pools and NFT staking
+- **Volume bots and copy trading** — manage trading volume and mirror target wallets
+- **Holder snapshots and token management** — export holders, edit token settings, revoke authorities
+- **AI Skills** — call on-chain tools directly from an AI assistant
 
-## 支持的链
+## Chains
 
-**EVM**：BNB Chain · Ethereum · Base · Arbitrum One · Polygon · X Layer · opBNB
-**非 EVM**：Solana（独立站点 [sol.gtokentool.com](https://sol.gtokentool.com/)）
+| Chain | Notes |
+| --- | --- |
+| **BNB Chain** | Primary network. Membership and bonding-curve tools run on BNB Chain mainnet only. |
+| **Solana** | Dedicated site: [sol.gtokentool.com](https://sol.gtokentool.com/) |
+| **Ethereum** | ERC-20 and ERC-721 |
+| **Base** | ERC-20 |
+| **Arbitrum One** | ERC-20 and liquidity tools |
+| **Polygon · X Layer · opBNB** | Token launch and liquidity tools |
 
-> 功能范围说明：市值会员开通与内盘（Four 专区 / 蝴蝶内盘）目前仅在 **BNB Chain 主网**可用；部分批量工具只在 BNB Chain 与 Solana 上提供。切错链时页面仍可浏览，写操作会被禁用并提示切换。
+Some batch tools are available on BNB Chain and Solana only. On an unsupported chain the interface stays browsable, but write actions are disabled with a prompt to switch.
 
-## 三步开始
+## Get started
 
-1. **连接钱包** —— MetaMask、OKX Wallet、TokenPocket 等浏览器钱包，或手机钱包内置浏览器
-2. **选择公链和代币类型** —— 先选链，再选标准币 / 税制币 / 分红币等类型
-3. **填写参数并部署** —— 名称、符号、总量、税率等填完点部署，签名后链上确认
+1. **Connect a wallet** — MetaMask, OKX Wallet, TokenPocket, or a mobile wallet browser
+2. **Pick a chain and a token type** — standard, tax, holder-rewards, compounding and more
+3. **Set the parameters and deploy** — confirm the fee before signing; failed deployments are not charged
 
-代币创建后可以在 [代币管理](https://www.gtokentool.com/managetokens?utm_source=github&utm_medium=profile&utm_campaign=platform_intro) 里改信息、加池、锁仓、开分红。
+## Docs
 
-## 可信度
+- [Documentation](https://docs.gtokentool.com/) — step-by-step guides for every tool
+- [Contract source](https://github.com/Gtokentool/gtokentoolcontract) — Solidity contracts used by the platform
+- [AI Skills](https://github.com/Gtokentool/gtokentool-ai-skills) — agent skills for Binance Agentic Wallet
 
-- **合约源码**：[gtokentoolcontract](https://github.com/Gtokentool/gtokentoolcontract) 公开可查，部署地址以区块浏览器为准
-- **审计状态**：合约经过内部审查，未提供第三方审计报告；以公开源码为最终依据
-- **安全问题**：请通过 [SECURITY.md](https://github.com/Gtokentool/.github/blob/main/SECURITY.md) 的私密渠道报告，不要在公开 Issue 里贴私钥、助记词或 API Key
+## Security
 
-## 官方渠道
-
-| 渠道 | 链接 |
-|---|---|
-| 官网 | https://www.gtokentool.com/ |
-| 文档 | https://docs.gtokentool.com/ |
-| Telegram 中文社区 | https://t.me/gtokentool |
-| Telegram 全球社区 | https://t.me/GToken_EN |
-| X | https://x.com/gtokentool |
-| YouTube | https://www.youtube.com/@GTokenTool |
-
-<details>
-<summary><strong>完整功能目录（BNB Chain / EVM）</strong></summary>
-
-| 分类 | 工具 |
-|---|---|
-| 发币 | [一键发币](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=profile&utm_campaign=platform_intro) · [建池并买入](https://www.gtokentool.com/createLiquidityAndBuy) · [稳定币兑换](https://www.gtokentool.com/stableSwap) |
-| 代币管理 | [代币管理](https://www.gtokentool.com/managetokens) · [持币快照](https://www.gtokentool.com/fwlist) · [增加持币地址](https://www.gtokentool.com/increaseAddr) |
-| 流动性 | [添加 / 撤除流动性](https://www.gtokentool.com/addliquidity) |
-| 锁仓 | [代币锁](https://www.gtokentool.com/tokenlock) · [LP 锁](https://www.gtokentool.com/lplock) |
-| 批量工具 | [批量转账](https://www.gtokentool.com/sendertoken) · [批量发 NFT](https://www.gtokentool.com/sendernft) · [同块 Bundle](https://www.gtokentool.com/bundle) |
-| 发行与挖矿 | [IDO](https://www.gtokentool.com/idov2) · [IDO 列表](https://www.gtokentool.com/idov2/list) · [质押挖矿](https://www.gtokentool.com/mining) · [质押 NFT](https://www.gtokentool.com/pledgeNFT) |
-| 市值与交易 | [市值管理](https://www.gtokentool.com/bot) · [Flap 蝴蝶](https://www.gtokentool.com/flap) · [Four 专区](https://www.gtokentool.com/FourSell) |
-| NFT 与铭文 | [NFT 创建](https://www.gtokentool.com/nft) · [铭文](https://www.gtokentool.com/createInscription) |
-
-</details>
-
-<details>
-<summary><strong>完整功能目录（Solana）</strong></summary>
-
-Solana 工具在独立站点：[sol.gtokentool.com](https://sol.gtokentool.com/?utm_source=github&utm_medium=profile&utm_campaign=platform_intro)
-
-| 分类 | 工具 |
-|---|---|
-| 发币 | 创建代币 · 克隆代币 · 代币管理 · 合约安全分析 |
-| 预售 | 创建预售 · 预售管理 |
-| 空投 | 跟卖机器人 · 自动冻结 · 便捷冻结 · 定向买入 |
-| 市值 | Jup / Raydium / Pump 市值管理 |
-| Pump | 开盘并买入 · 新地址买入 · Bundle |
-
-</details>
-
-<details>
-<summary><strong>English</strong></summary>
-
-### GTokenTool — launch and operate tokens across multiple chains
-
-No code required. Connect a wallet and deploy a token in minutes.
-
-**Start here**
-
-- [Launch a token on BNB Chain](https://www.gtokentool.com/en/tokenfactory?utm_source=github&utm_medium=profile&utm_campaign=platform_intro)
-- [Launch a token on Solana](https://sol.gtokentool.com/?utm_source=github&utm_medium=profile&utm_campaign=platform_intro)
-- [Browse all tools](https://www.gtokentool.com/en?utm_source=github&utm_medium=profile&utm_campaign=platform_intro)
-- [Docs](https://docs.gtokentool.com/?utm_source=github&utm_medium=profile&utm_campaign=platform_intro) · [Contract source](https://github.com/Gtokentool/gtokentoolcontract) · [AI Skills](https://github.com/Gtokentool/gtokentool-ai-skills)
-
-**What you can do**
-
-- Launch tokens on multiple chains — standard, tax, holder-rewards, compounding and ERC-314 types
-- Add and remove liquidity on major V2 DEXes
-- Lock tokens and LP, with unlock times verifiable on-chain
-- Send tokens or NFTs to hundreds of addresses in one go, with holder snapshots
-- Run presales, IDO pages, staking pools and NFT staking
-- Manage trading volume with bots and copy-trade target wallets
-- Export holder lists and manage token settings
-- Use AI Skills to call on-chain tools from an AI assistant
-
-**Supported chains**
-
-BNB Chain, Ethereum, Base, Arbitrum One, Polygon, X Layer, opBNB — plus Solana on its own site, [sol.gtokentool.com](https://sol.gtokentool.com/).
-
-Membership and bonding-curve tools run on BNB Chain mainnet only. Some batch tools are available on BNB Chain and Solana only. On an unsupported chain the page stays browsable, but write actions are disabled with a prompt to switch.
-
-**Get started**
-
-1. Connect a wallet — MetaMask, OKX Wallet, TokenPocket, or a mobile wallet browser
-2. Pick a chain and a token type
-3. Fill in the parameters and deploy
-
-**Trust**
-
-- Contract source is public: [gtokentoolcontract](https://github.com/Gtokentool/gtokentoolcontract). Verify deployed addresses on the block explorer.
 - Contracts are internally reviewed. No third-party audit report is provided — the public source is the reference.
-- Report security issues privately per SECURITY.md. Never post private keys, seed phrases or API keys in public issues.
+- Report vulnerabilities privately per [SECURITY.md](./SECURITY.md). Never post private keys, seed phrases or API keys in public issues.
 
-**Official channels**
+<details>
+<summary><strong>Full tool list</strong></summary>
 
-[Website](https://www.gtokentool.com/) · [Docs](https://docs.gtokentool.com/) · [Telegram (CN)](https://t.me/gtokentool) · [Telegram (Global)](https://t.me/GToken_EN) · [X](https://x.com/gtokentool) · [YouTube](https://www.youtube.com/@GTokenTool)
+**Create**
+- [Token creator](https://www.gtokentool.com/tokenfactory) · [Liquidity + first buy](https://www.gtokentool.com/createLiquidityAndBuy) · [Stablecoin swap](https://www.gtokentool.com/stableSwap)
+
+**Manage**
+- [Token console](https://www.gtokentool.com/managetokens) · [Holder snapshot](https://www.gtokentool.com/fwlist) · [Grow holders](https://www.gtokentool.com/increaseAddr)
+
+**Liquidity & locks**
+- [Add / remove liquidity](https://www.gtokentool.com/addliquidity) · [Token lock](https://www.gtokentool.com/tokenlock) · [LP lock](https://www.gtokentool.com/lplock)
+
+**Batch tools**
+- [Multisender](https://www.gtokentool.com/sendertoken) · [Batch NFTs](https://www.gtokentool.com/sendernft) · [Same-block bundle](https://www.gtokentool.com/bundle)
+
+**Launch & stake**
+- [IDO](https://www.gtokentool.com/idov2) · [IDO list](https://www.gtokentool.com/idov2/list) · [Staking](https://www.gtokentool.com/mining) · [NFT staking](https://www.gtokentool.com/pledgeNFT)
+
+**Trading & volume**
+- [Volume management](https://www.gtokentool.com/bot) · [Flap](https://www.gtokentool.com/flap) · [Four](https://www.gtokentool.com/FourSell)
+
+**NFT & inscriptions**
+- [NFT creator](https://www.gtokentool.com/nft) · [Inscriptions](https://www.gtokentool.com/createInscription)
+
+</details>
+
+<details>
+<summary><strong>中文说明</strong></summary>
+
+**GTokenTool** 是一套多链代币发行与代币运营工具。连接钱包，不写代码，几分钟完成发币。
+
+- **发币**：标准币、税制币、持币分红、复利、ERC-314 等类型
+- **流动性**：建池、加池、撤池，支持主流 V2 DEX
+- **锁仓**：代币锁与 LP 锁，解锁时间链上可查
+- **批量工具**：一次给上百个地址发币或 NFT
+- **发行与质押**：IDO、质押挖矿、NFT 质押
+- **市值与跟单**：成交量管理、跟单目标地址
+- **代币管理**：持币快照、代币信息修改、权限控制
+- **AI Skills**：让 AI 助手直接调用链上工具
+
+**支持的链**：BNB Chain、Ethereum、Base、Arbitrum One、Polygon、X Layer、opBNB，以及独立站点 [sol.gtokentool.com](https://sol.gtokentool.com/)。
+
+市值会员与内盘（Four 专区 / 蝴蝶内盘）仅在 **BNB Chain 主网**可用；部分批量工具只在 BNB Chain 与 Solana 提供。
+
+**三步开始**：连接钱包 → 选链和代币类型 → 填参数并部署。
 
 </details>
 
 ---
 
-<p align="center"><sub>本页内容仅供信息参考，不构成投资建议。代币发行与交易存在风险，请自行评估。 · For informational purposes only — not investment advice. Launching and trading tokens carries risk.</sub></p>
+<p align="center">
+  <sub>For informational purposes only — not investment advice. Launching and trading tokens carries risk.</sub>
+</p>
