@@ -6,8 +6,14 @@
 </p>
 
 <p align="center">
-  <strong>Multi-chain token launch and operations toolkit.</strong><br>
+  <strong>Multi-chain token launch and management toolkit.</strong><br>
   <sub>No code required — connect a wallet and deploy in minutes.</sub>
+</p>
+
+<p align="center">
+  <a href="https://www.gtokentool.com/en/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-launch"><strong>Launch a token →</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.gtokentool.com/en?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-tools"><strong>Browse all tools →</strong></a>
 </p>
 
 
@@ -97,6 +103,10 @@ Solana, Sui, Tron and TON each run on their own site with their own tool set, an
 
 - Contracts are internally reviewed. No third-party audit report is provided — the public source is the reference.
 - Report vulnerabilities privately per [SECURITY.md](./SECURITY.md). Never post private keys, seed phrases or API keys in public issues.
+
+## Community
+
+[Telegram (Chinese)](https://t.me/gtokentool?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=community-telegram-cn) · [Telegram (English)](https://t.me/GToken_EN?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=community-telegram-en) · [X](https://x.com/gtokentool?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=community-x) · [YouTube](https://www.youtube.com/@GTokenTool?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=community-youtube)
 
 ---
 
