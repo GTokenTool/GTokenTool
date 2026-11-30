@@ -43,7 +43,7 @@
 
 ## Tools by chain
 
-BNB Chain runs the full EVM suite, the other EVM networks cover the core creation, liquidity and lock tools, and the non-EVM chains — Solana, Sui, Tron and TON — each run on their own site with their own tool set. Solana has the widest non-EVM coverage.
+Solana, Sui, Tron and TON each run on their own site with their own tool set, and Solana has the widest non-EVM coverage. BNB Chain runs the full EVM suite; the other EVM networks cover the core creation, liquidity and lock tools.
 
 ### Solana — [sol.gtokentool.com](https://sol.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=solana)
 
@@ -71,7 +71,7 @@ BNB Chain runs the full EVM suite, the other EVM networks cover the core creatio
 - **Wallet control** — block or unblock addresses, and batch-generate wallets for distribution.
 - **Batch transfers** — send a token to many addresses in one run.
 - **Cetus pools** — create a pool with a first buy, add and remove liquidity, lock LP, and open stable pools.
-- **NFT and volume** — mint a Sui NFT collection, and run a volume bot on Sui.
+- **NFT and volume** — mint Sui NFTs, and run a volume bot on Sui.
 
 ### Tron — [tron.gtokentool.com](https://tron.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron)
 
