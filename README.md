@@ -22,16 +22,9 @@
 
 ---
 
-## Features
+## What it does
 
-- **Token launch** — standard, tax, holder-rewards, compounding and ERC-314 types on multiple chains
-- **Liquidity management** — create, add and remove V2 liquidity on mainstream DEXes
-- **Token and LP locks** — unlock times are verifiable on-chain
-- **Batch transfers and airdrops** — send tokens or NFTs to hundreds of addresses per transaction
-- **Presales, IDOs and staking** — launch pages, presale management, staking pools and NFT staking
-- **Volume bots and copy trading** — manage trading volume and mirror target wallets
-- **Holder snapshots and token management** — export holders, edit token settings, revoke authorities
-- **AI Skills** — call on-chain tools directly from an AI assistant
+GTokenTool is a no-code platform for launching and running tokens on multiple chains. Connect a wallet, pick a chain and a token type, and deploy in minutes; then use the same account to add and lock liquidity, airdrop to many wallets, run presales and staking, and manage trading volume or copy trade. It covers 13 EVM chains plus Solana, Sui, Tron and TON.
 
 ## Chains
 
@@ -104,21 +97,6 @@ Solana, Sui, Tron and TON each run on their own site with their own tool set, an
 
 - Contracts are internally reviewed. No third-party audit report is provided — the public source is the reference.
 - Report vulnerabilities privately per [SECURITY.md](./SECURITY.md). Never post private keys, seed phrases or API keys in public issues.
-
-<details>
-<summary><strong>Full tool list</strong></summary>
-
-| Area | Tools |
-| --- | --- |
-| Create | [Token creator](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=token-creator) · [Liquidity + first buy](https://www.gtokentool.com/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=liquidity-first-buy) · [Stablecoin swap](https://www.gtokentool.com/stableSwap?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=stablecoin-swap) |
-| Manage | [Token console](https://www.gtokentool.com/managetokens?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=token-console) · [Holder snapshot](https://www.gtokentool.com/fwlist?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=holder-snapshot) · [Grow holders](https://www.gtokentool.com/increaseAddr?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=grow-holders) |
-| Liquidity & locks | [Add / remove liquidity](https://www.gtokentool.com/addliquidity?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=add-remove-liquidity) · [Token lock](https://www.gtokentool.com/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=token-lock) · [LP lock](https://www.gtokentool.com/lplock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=lp-lock) |
-| Batch tools | [Multisender](https://www.gtokentool.com/sendertoken?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=multisender) · [Batch NFTs](https://www.gtokentool.com/sendernft?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=batch-nfts) · [Same-block bundle](https://www.gtokentool.com/bundle?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=same-block-bundle) |
-| Launch & stake | [IDO](https://www.gtokentool.com/idov2?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ido) · [IDO list](https://www.gtokentool.com/idov2/list?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ido-list) · [Staking](https://www.gtokentool.com/mining?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=staking) · [NFT staking](https://www.gtokentool.com/pledgeNFT?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=nft-staking) |
-| Trading & volume | [Volume bots](https://www.gtokentool.com/bot?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=volume-bots) · [Flap](https://www.gtokentool.com/flap?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=flap) · [Four](https://www.gtokentool.com/FourSell?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=four) |
-| NFT & inscriptions | [NFT creator](https://www.gtokentool.com/nft?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=nft-creator) · [Inscriptions](https://www.gtokentool.com/createInscription?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=inscriptions) |
-
-</details>
 
 ---
 
