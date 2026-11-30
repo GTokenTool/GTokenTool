@@ -47,6 +47,8 @@ GTokenTool 是一個免寫程式的代幣發行與營運平台。連接錢包、
 
 > 各鏈工具覆蓋不完全一致：會員與內盤工具僅在 BNB Chain 主網提供，部分批次工具僅在 BNB Chain 與 Solana 提供。不支援某工具的鏈上頁面仍可瀏覽，但寫入操作會被停用並提示切換網路。
 
+![GTokenTool homepage](img/home-zh-TW.jpg)
+
 ## 各鏈工具
 
 Solana、Sui、Tron、TON 各自有獨立網站與工具集，其中 Solana 覆蓋最完整。BNB Chain 提供完整的 EVM 工具集，其他 EVM 鏈涵蓋發幣、流動性、鎖倉等核心工具。

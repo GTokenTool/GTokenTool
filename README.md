@@ -40,6 +40,8 @@ GTokenTool is a no-code platform for launching and running tokens on multiple ch
 
 > BNB Chain is the primary network: membership and bonding-curve tools run on BNB Chain mainnet only. Some batch tools are available on BNB Chain and Solana only. On an unsupported chain the interface stays browsable, but write actions are disabled with a prompt to switch.
 
+![GTokenTool homepage](docs/lang/img/home-en.jpg)
+
 ## Tools by chain
 
 Solana, Sui, Tron and TON each run on their own site with their own tool set, and Solana has the widest non-EVM coverage. BNB Chain runs the full EVM suite; the other EVM networks cover the core creation, liquidity and lock tools.

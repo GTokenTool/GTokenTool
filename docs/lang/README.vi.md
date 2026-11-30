@@ -47,6 +47,8 @@ GTokenTool là nền tảng không cần code để phát hành và vận hành 
 
 > Mức độ công cụ khác nhau theo từng mạng: công cụ hội viên và bonding curve chỉ chạy trên mainnet BNB Chain, một số công cụ gửi hàng loạt chỉ có trên BNB Chain và Solana. Ở mạng không có công cụ, trang vẫn xem được nhưng thao tác ghi sẽ bị vô hiệu và nhắc chuyển mạng.
 
+![GTokenTool homepage](img/home-vi.jpg)
+
 ## Công cụ theo mạng
 
 Solana, Sui, Tron và TON có site riêng với bộ công cụ riêng, trong đó Solana đầy đủ nhất. BNB Chain cung cấp trọn bộ công cụ EVM; các mạng EVM còn lại phủ phần tạo token, thanh khoản, khóa và gửi hàng loạt.

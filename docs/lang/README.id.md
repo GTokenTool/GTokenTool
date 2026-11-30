@@ -47,6 +47,8 @@ GTokenTool adalah platform tanpa koding untuk meluncurkan dan menjalankan token.
 
 > Cakupan alat berbeda per jaringan: alat membership dan bonding curve hanya berjalan di mainnet BNB Chain, sebagian alat kirim massal hanya di BNB Chain dan Solana. Di jaringan tanpa alat tersebut halaman tetap bisa dibuka, tetapi aksi tulis dinonaktifkan dengan ajakan ganti jaringan.
 
+![GTokenTool homepage](img/home-id.jpg)
+
 ## Alat per jaringan
 
 Solana, Sui, Tron, dan TON punya situs dan set alat sendiri, dan Solana paling lengkap. BNB Chain menyediakan seluruh set EVM; jaringan EVM lain mencakup pembuatan, likuiditas, penguncian, dan kirim massal.

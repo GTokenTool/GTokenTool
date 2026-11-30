@@ -47,6 +47,8 @@ GTokenTool is een no-code platform om tokens te lanceren en te beheren. Verbind 
 
 > De tooldekking verschilt per chain: membership- en bonding-curve-tools draaien alleen op BNB Chain mainnet, en sommige bulkverzend-tools alleen op BNB Chain en Solana. Op een chain zonder de tool blijft de pagina zichtbaar, maar schrijfacties zijn uitgeschakeld met een melding om te wisselen.
 
+![GTokenTool homepage](img/home-nl.jpg)
+
 ## Tools per chain
 
 Solana, Sui, Tron en TON hebben elk een eigen site met eigen tools, en Solana is het meest compleet. BNB Chain biedt de volledige EVM-set; de overige EVM-chains dekken aanmaken, liquiditeit, vergrendelen en bulkverzending.

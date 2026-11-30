@@ -47,6 +47,8 @@ GTokenTool은 코드 없이 토큰을 발행하고 운영하는 플랫폼입니�
 
 > 체인마다 제공되는 도구가 다릅니다. 멤버십과 본딩 커브(내부 마켓) 도구는 BNB Chain 메인넷에서만, 일부 대량 전송 도구는 BNB Chain과 Solana에서만 제공됩니다. 미지원 체인에서도 페이지는 볼 수 있지만 쓰기 작업은 비활성화되고 전환 안내가 표시됩니다.
 
+![GTokenTool homepage](img/home-ko.jpg)
+
 ## 체인별 도구
 
 Solana, Sui, Tron, TON은 각각 별도 사이트와 도구 세트를 운영하며 Solana가 가장 폭넓습니다. BNB Chain은 EVM 도구 전체를 제공하고, 나머지 EVM 체인은 발행·유동성·락업 등 핵심 도구를 지원합니다.

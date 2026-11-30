@@ -47,6 +47,8 @@ GTokenTool, kod yazmadan token çıkarıp yönetebileceğin bir platformdur. Cü
 
 > Araç kapsamı zincire göre değişir: üyelik ve bonding curve araçları yalnızca BNB Chain mainnet’te, bazı toplu gönderim araçları yalnızca BNB Chain ve Solana’da çalışır. Aracın olmadığı bir zincirde sayfa görüntülenebilir ama yazma işlemleri devre dışı kalır ve zincir değiştirme uyarısı çıkar.
 
+![GTokenTool homepage](img/home-tr.jpg)
+
 ## Zincire göre araçlar
 
 Solana, Sui, Tron ve TON kendi sitesi ve kendi araç setiyle çalışır; en kapsamlısı Solana’dır. BNB Chain tüm EVM setini sunar, diğer EVM zincirleri oluşturma, likidite, kilit ve toplu gönderim araçlarını kapsar.
