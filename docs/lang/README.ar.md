@@ -51,7 +51,7 @@
 
 ‏Solana وSui وTron وTON لكل منها موقعها وأدواتها الخاصة، وSolana الأكثر شمولاً. توفر BNB Chain كامل أدوات EVM، أما بقية شبكات EVM فتغطي الإنشاء والسيولة والقفل والإرسال الجماعي.
 
-### ‏Solana
+<h3 align="right">Solana</h3>
 
 - **إنشاء الرموز** — رموز SPL القياسية، وToken-2022 بضريبة على المعاملة، ورموز مكافآت الحائزين؛ أنشئ عنوان vanity قبل النشر؛ وانسخ رمزاً موجوداً بنفس العرض والبيانات الوصفية. [إنشاء رمز](https://sol.gtokentool.com/Token/createToken?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-token-create) · [عنوان vanity](https://sol.gtokentool.com/walletManagement/LiangHao?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-vanity) · [نسخ الرمز](https://sol.gtokentool.com/Token/cloneToken?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-clone)
 - **إدارة الرمز** — تحديث الاسم والرمز والأيقونة، وسك عرض إضافي، والتنازل عن صلاحيتي السك والتجميد، وتجميد الحسابات، وحرق الرموز، وسحب رسوم Token-2022، وتصدير لقطة الحائزين، وفحص المخاطر. [لوحة الرمز](https://sol.gtokentool.com/Token/management?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-console) · [لقطة الحائزين](https://sol.gtokentool.com/Token/Snapshot?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-snapshot) · [فحص المخاطر](https://sol.gtokentool.com/Token/audit?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-audit)
@@ -73,20 +73,20 @@
 - **أدوات التداول** — بوتات حجم تتداول وفق جدول، ونسخ تداول يتبع محفظة مستهدفة، وإطلاقات منحنى الربط Flap / Four على BNB Chain. [بوتات الحجم](https://www.gtokentool.com/ar/bot?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=volume-bots) · [Flap](https://www.gtokentool.com/ar/flap?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=flap) · [Four](https://www.gtokentool.com/ar/FourSell?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=four)
 - **NFT والنقوش** — نشر مجموعة NFT، وسك دفعة واحدة، ونقش بيانات على السلسلة. [إنشاء NFT](https://www.gtokentool.com/ar/nft?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=nft-creator) · [النقوش](https://www.gtokentool.com/ar/createInscription?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=inscriptions)
 
-### ‏Sui
+<h3 align="right">Sui</h3>
 
 - **إنشاء الرموز** — إنشاء عملة Sui، وسك عرض إضافي، وتحديث الاسم والرمز والأيقونة، وحرق الرموز، وحجب العناوين أو رفع الحجب. [إنشاء رمز](https://sui.gtokentool.com/ar/Token/createToken?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-create) · [سك](https://sui.gtokentool.com/ar/Token/mint?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-mint) · [حرق](https://sui.gtokentool.com/ar/Token/burn?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-burn) · [حجب العناوين](https://sui.gtokentool.com/ar/Token/block?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-block)
 - **السيولة** — إنشاء مجمع على Cetus، وإضافة السيولة وسحبها. [إنشاء مجمع](https://sui.gtokentool.com/ar/LiquidityManagement/createPool?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-create-pool) · [إضافة سيولة](https://sui.gtokentool.com/ar/LiquidityManagement/addLiquidity?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-add-liquidity) · [سحب السيولة](https://sui.gtokentool.com/ar/LiquidityManagement/removeLiquidity?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-remove-liquidity)
 - **الأدوات الجماعية** — إرسال جماعي، وتجميع عدة محافظ في واحدة، وتحويل مرحلي (relay)، وإنشاء محافظ دفعة واحدة. [إرسال جماعي](https://sui.gtokentool.com/ar/batchTool/batchTransfer/Token?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-batch-transfer) · [تجميع](https://sui.gtokentool.com/ar/batchTool/batchTransfer/manyToOne?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-sweep) · [تحويل مرحلي](https://sui.gtokentool.com/ar/batchTool/batchTransfer/relay?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-relay) · [محافظ دفعة واحدة](https://sui.gtokentool.com/ar/walletManagement/batchCreateWallet?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-batch-wallets)
 - **بوت الحجم** — يتداول من المحافظ المختارة على فترات ثابتة. [بوتات الحجم](https://sui.gtokentool.com/ar/market?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui-volume)
 
-### ‏Tron
+<h3 align="right">Tron</h3>
 
 - **إنشاء الرموز** — إنشاء رمز TRC-20 ونشر الكود المصدري ليتحقق منه الحائزون. [إنشاء رمز](https://tron.gtokentool.com/ar/createToken?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron-create)
 - **الأدوات الجماعية** — إرسال جماعي وتجميع عدة محافظ في واحدة. [إرسال جماعي](https://tron.gtokentool.com/ar/batchSender?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron-batch-send) · [تجميع](https://tron.gtokentool.com/ar/collect?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron-collect)
 - **المحافظ والرسوم** — إنشاء محافظ دفعة واحدة واستئجار الطاقة: أوفر من الدفع المباشر بـ TRX. [محافظ دفعة واحدة](https://tron.gtokentool.com/ar/wallet?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron-wallets) · [استئجار الطاقة](https://tron.gtokentool.com/ar/energy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron-energy)
 
-### ‏TON
+<h3 align="right">TON</h3>
 
 - **إنشاء الرموز** — إنشاء Jetton وإدارته بعد ذلك. [إنشاء رمز](https://ton.gtokentool.com/ar/create?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-create) · [لوحة الرمز](https://ton.gtokentool.com/ar/management?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-console)
 - **الأدوات الجماعية** — إرسال جماعي، وإنشاء محافظ دفعة واحدة، وتجميع من عدة محافظ. [إرسال جماعي](https://ton.gtokentool.com/ar/send?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-multisender) · [محافظ دفعة واحدة](https://ton.gtokentool.com/ar/send?tab=2&utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-batch-wallets) · [تجميع](https://ton.gtokentool.com/ar/collection?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-sweeper)
