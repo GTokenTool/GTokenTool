@@ -10,6 +10,26 @@
 </p>
 
 <p align="center">
+  <b>English</b> ·
+  <a href="docs/lang/README.zh-CN.md">简体中文</a> ·
+  <a href="docs/lang/README.zh-TW.md">繁體中文</a> ·
+  <a href="docs/lang/README.ja.md">日本語</a> ·
+  <a href="docs/lang/README.ko.md">한국어</a> ·
+  <a href="docs/lang/README.vi.md">Tiếng Việt</a> ·
+  <a href="docs/lang/README.id.md">Bahasa Indonesia</a> ·
+  <a href="docs/lang/README.es.md">Español</a> ·
+  <a href="docs/lang/README.pt-BR.md">Português</a> ·
+  <a href="docs/lang/README.ru.md">Русский</a> ·
+  <a href="docs/lang/README.ar.md">العربية</a> ·
+  <a href="docs/lang/README.fr.md">Français</a> ·
+  <a href="docs/lang/README.de.md">Deutsch</a> ·
+  <a href="docs/lang/README.tr.md">Türkçe</a> ·
+  <a href="docs/lang/README.it.md">Italiano</a> ·
+  <a href="docs/lang/README.nl.md">Nederlands</a> ·
+  <a href="docs/lang/README.hi.md">हिन्दी</a>
+</p>
+
+<p align="center">
   <a href="#features">Features</a> ·
   <a href="#chains">Chains</a> ·
   <a href="#get-started">Get started</a> ·
@@ -22,10 +42,6 @@
 **[Launch on BNB Chain →](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme)** &nbsp;·&nbsp;
 **[Launch on Solana →](https://sol.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme)** &nbsp;·&nbsp;
 **[All tools →](https://www.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme)**
-
-<p align="center">
-  <img src="./assets/screenshot-launch.png" alt="GTokenTool token creator" width="100%">
-</p>
 
 ## Features
 
@@ -40,14 +56,25 @@
 
 ## Chains
 
-| Chain | Notes |
-| --- | --- |
-| **BNB Chain** | Primary network. Membership and bonding-curve tools run on BNB Chain mainnet only. |
-| **Solana** | Dedicated site: [sol.gtokentool.com](https://sol.gtokentool.com/) |
-| **Ethereum** | ERC-20 and ERC-721 |
-| **Base** | ERC-20 |
-| **Arbitrum One** | ERC-20 and liquidity tools |
-| **Polygon · X Layer · opBNB** | Token launch and liquidity tools |
+| Network | Kind | Notes |
+| --- | --- | --- |
+| BNB Chain | EVM | Primary network. Membership and bonding-curve tools run on mainnet only. |
+| Ethereum | EVM | ERC-20 and ERC-721 |
+| Base | EVM | ERC-20 |
+| Arbitrum One | EVM | ERC-20 and liquidity tools |
+| Polygon | EVM | Token launch and liquidity tools |
+| opBNB | EVM | Token launch and liquidity tools |
+| Core | EVM | Token launch and liquidity tools |
+| X Layer | EVM | Token launch and liquidity tools |
+| Conflux eSpace | EVM | Token launch and liquidity tools |
+| ApeChain | EVM | Token launch and liquidity tools |
+| Morph | EVM | Token launch and liquidity tools |
+| Robinhood Chain | EVM | Token launch and liquidity tools |
+| ARC | EVM | Token launch and liquidity tools |
+| Solana | SVM | Dedicated site: [sol.gtokentool.com](https://sol.gtokentool.com/) |
+| Sui | Move | Token creation, batch transfer and volume tools |
+| Tron | TVM | Token creation, batch tools and volume tools |
+| TON | TVM | Token creation and batch transfer |
 
 Some batch tools are available on BNB Chain and Solana only. On an unsupported chain the interface stays browsable, but write actions are disabled with a prompt to switch.
 
@@ -91,28 +118,6 @@ Some batch tools are available on BNB Chain and Solana only. On an unsupported c
 
 **NFT & inscriptions**
 - [NFT creator](https://www.gtokentool.com/nft) · [Inscriptions](https://www.gtokentool.com/createInscription)
-
-</details>
-
-<details>
-<summary><strong>中文说明</strong></summary>
-
-**GTokenTool** 是一套多链代币发行与代币运营工具。连接钱包，不写代码，几分钟完成发币。
-
-- **发币**：标准币、税制币、持币分红、复利、ERC-314 等类型
-- **流动性**：建池、加池、撤池，支持主流 V2 DEX
-- **锁仓**：代币锁与 LP 锁，解锁时间链上可查
-- **批量工具**：一次给上百个地址发币或 NFT
-- **发行与质押**：IDO、质押挖矿、NFT 质押
-- **市值与跟单**：成交量管理、跟单目标地址
-- **代币管理**：持币快照、代币信息修改、权限控制
-- **AI Skills**：让 AI 助手直接调用链上工具
-
-**支持的链**：BNB Chain、Ethereum、Base、Arbitrum One、Polygon、X Layer、opBNB，以及独立站点 [sol.gtokentool.com](https://sol.gtokentool.com/)。
-
-市值会员与内盘（Four 专区 / 蝴蝶内盘）仅在 **BNB Chain 主网**可用；部分批量工具只在 BNB Chain 与 Solana 提供。
-
-**三步开始**：连接钱包 → 选链和代币类型 → 填参数并部署。
 
 </details>
 
