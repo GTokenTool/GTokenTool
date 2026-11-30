@@ -12,17 +12,11 @@
 
 
 
-<p align="center">
-  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">BNB Chain</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Ethereum</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Base</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Arbitrum</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Polygon</a><br>
-  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">opBNB</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Core</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">X Layer</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Conflux</a><br>
-  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">ApeChain</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Morph</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Robinhood</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">ARC</a><br>
-  <a href="https://sol.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Solana</a> · <a href="https://sui.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Sui</a> · <a href="https://tron.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Tron</a> · <a href="https://ton.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme">TON</a>
-</p>
+
 
 <p align="center">
-  <b>English</b> · <a href="docs/lang/README.zh-CN.md">简体中文</a> · <a href="docs/lang/README.zh-TW.md">繁體中文</a> · <a href="docs/lang/README.ja.md">日本語</a><br>
-  <a href="docs/lang/README.ko.md">한국어</a> · <a href="docs/lang/README.vi.md">Tiếng Việt</a> · <a href="docs/lang/README.id.md">Bahasa Indonesia</a> · <a href="docs/lang/README.es.md">Español</a><br>
-  <a href="docs/lang/README.pt-BR.md">Português</a> · <a href="docs/lang/README.ru.md">Русский</a> · <a href="docs/lang/README.ar.md">العربية</a> · <a href="docs/lang/README.fr.md">Français</a><br>
+  <b>English</b> · <a href="docs/lang/README.zh-CN.md">简体中文</a> · <a href="docs/lang/README.zh-TW.md">繁體中文</a> · <a href="docs/lang/README.ja.md">日本語</a> · <a href="docs/lang/README.ko.md">한국어</a> · <a href="docs/lang/README.vi.md">Tiếng Việt</a><br>
+  <a href="docs/lang/README.id.md">Bahasa Indonesia</a> · <a href="docs/lang/README.es.md">Español</a> · <a href="docs/lang/README.pt-BR.md">Português</a> · <a href="docs/lang/README.ru.md">Русский</a> · <a href="docs/lang/README.ar.md">العربية</a> · <a href="docs/lang/README.fr.md">Français</a><br>
   <a href="docs/lang/README.de.md">Deutsch</a> · <a href="docs/lang/README.tr.md">Türkçe</a> · <a href="docs/lang/README.it.md">Italiano</a> · <a href="docs/lang/README.nl.md">Nederlands</a> · <a href="docs/lang/README.hi.md">हिन्दी</a>
 </p>
 
@@ -41,27 +35,11 @@
 
 ## Chains
 
-| Network | Kind | Notes |
-| --- | --- | --- |
-| BNB Chain | EVM | Primary network. Membership and bonding-curve tools run on mainnet only. |
-| Ethereum | EVM | ERC-20 and ERC-721 |
-| Base | EVM | ERC-20 |
-| Arbitrum One | EVM | ERC-20 and liquidity tools |
-| Polygon | EVM | Token launch and liquidity tools |
-| opBNB | EVM | Token launch and liquidity tools |
-| Core | EVM | Token launch and liquidity tools |
-| X Layer | EVM | Token launch and liquidity tools |
-| Conflux eSpace | EVM | Token launch and liquidity tools |
-| ApeChain | EVM | Token launch and liquidity tools |
-| Morph | EVM | Token launch and liquidity tools |
-| Robinhood Chain | EVM | Token launch and liquidity tools |
-| ARC | EVM | Token launch and liquidity tools |
-| Solana | SVM | Dedicated site: [sol.gtokentool.com](https://sol.gtokentool.com/) |
-| Sui | Move | Token creation, batch transfer and volume tools |
-| Tron | TVM | Token creation, batch tools and volume tools |
-| TON | TVM | Token creation and batch transfer |
+**EVM** — <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">BNB Chain</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Ethereum</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Base</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Arbitrum One</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Polygon</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">opBNB</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Core</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">X Layer</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Conflux eSpace</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">ApeChain</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Morph</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Robinhood Chain</a> · <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme">ARC</a>
 
-Some batch tools are available on BNB Chain and Solana only. On an unsupported chain the interface stays browsable, but write actions are disabled with a prompt to switch.
+**Non-EVM** — <a href="https://sol.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Solana</a> · <a href="https://sui.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Sui</a> · <a href="https://tron.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Tron</a> · <a href="https://ton.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme">TON</a>
+
+> BNB Chain is the primary network: membership and bonding-curve tools run on BNB Chain mainnet only. Some batch tools are available on BNB Chain and Solana only. On an unsupported chain the interface stays browsable, but write actions are disabled with a prompt to switch.
 
 ## Get started
 
