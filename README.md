@@ -50,8 +50,8 @@
 ## Docs
 
 - [Documentation](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — step-by-step guides for every tool
-- [Contract source](https://github.com/Gtokentool/gtokentoolcontract) — Solidity contracts used by the platform
-- [AI Skills](https://github.com/Gtokentool/gtokentool-ai-skills) — agent skills for Binance Agentic Wallet
+- [Contract source](https://github.com/GTokenTool/GTokenTool-Contract) — Solidity contracts used by the platform
+- [AI Skills](https://github.com/GTokenTool/GTokenTool-AI-Skills) — agent skills for Binance Agentic Wallet
 
 ## Security
 
