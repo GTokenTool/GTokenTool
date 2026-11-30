@@ -39,6 +39,16 @@
 
 GTokenTool 是一个无需写代码的代币发行与运营平台。连接钱包、选择链和代币类型，几分钟内完成部署；同一个账号还能添加和锁定流动性、向多个钱包空投、发起预售与质押，以及管理市值和跟单。覆盖 13 条 EVM 链，外加 Solana、Sui、Tron 和 TON。
 
+## 快速入口
+
+| 链 | 站点 | 适合 |
+| --- | --- | --- |
+| EVM（BNB Chain、Ethereum、Base、Arbitrum 等 13 条） | [gtokentool.com](https://www.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-evm) | 发币、建池与锁仓、批量转账、预售 |
+| Solana | [sol.gtokentool.com](https://sol.gtokentool.com/zh-CN?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sol) | SPL / Token-2022、Pump 与内盘、市值机器人与跟卖 |
+| Sui | [sui.gtokentool.com](https://sui.gtokentool.com/zh-CN?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-sui) | Sui Coin、Cetus 池、批量工具 |
+| Tron | [tron.gtokentool.com](https://tron.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-tron) | TRC-20、批量发送与归集、能量租赁 |
+| TON | [ton.gtokentool.com](https://ton.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=entry-ton) | Jetton、STON.fi 流动性、批量发送 |
+
 ## 支持的链
 
 **EVM** — [BNB Chain](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-bnb-chain&chainId=56) · [Ethereum](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-ethereum&chainId=1) · [Base](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-base&chainId=8453) · [Arbitrum One](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-arbitrum&chainId=42161) · [Polygon](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-polygon&chainId=137) · [opBNB](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-opbnb&chainId=204) · [Core](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-core&chainId=1116) · [X Layer](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-xlayer&chainId=196) · [Conflux eSpace](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-conflux&chainId=1030) · [ApeChain](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-apechain&chainId=33139) · [Morph](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-morph&chainId=2818) · [Robinhood Chain](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-robinhood&chainId=4663) · [ARC](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=chain-arc&chainId=5042)
@@ -99,6 +109,30 @@ Solana、Sui、Tron、TON 各自有独立站点和工具集，其中 Solana 覆�
 1. **连接钱包** —— MetaMask、OKX Wallet、TokenPocket，或手机钱包内置浏览器
 2. **选择链和代币类型** —— 标准币、税制币、持币分红、复利等
 3. **填写参数并部署** —— 签名前确认费用；部署失败不收费
+
+## 服务费用
+
+平台服务费按「链 × 代币模板」在发币页实时显示，连接钱包前就能看到，签名前可再确认一次；链上 gas 另计。批量、锁仓与市值等工具的费用规则见[服务费用说明](https://docs.gtokentool.com/fu-wu-fei-yong?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=fees)。
+
+## 常见问题
+
+**不会写代码也能发币吗？**
+可以。连接钱包、选链和模板、填名称与总量，然后在钱包里确认部署即可，全程不需要写合约代码。
+
+**一个币发出来要多少钱？**
+平台服务费随链和模板不同，发币页会实时报价；另外需要自己支付所在链的 gas。
+
+**创建代币和「上交易所」是一回事吗？**
+不是。发币只是把合约部署到链上；能不能交易要看你自己建池加流动性，是否上交易所则由交易所决定。
+
+**发完之后还能改名字或图标吗？**
+可以在代币管理里更新名称、符号和图标；税率、分红等机制参数绝大多数在部署时就确定，改不了。
+
+**合约源码在哪里能看到？**
+[contract 仓库](https://github.com/GTokenTool/GTokenTool-Contract) 公开了平台在用的 Solidity 合约，部署后也可以在区块浏览器核对。
+
+**代币被锁住了怎么办？**
+锁仓只作用于你自己的代币和 LP，解锁时间写在链上；[锁仓工具](https://www.gtokentool.com/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) 可以查到当前状态。
 
 ## 文档
 
