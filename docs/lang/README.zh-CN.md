@@ -8,12 +8,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-launch"><strong>一键发币 →</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=cta-tools"><strong>浏览全部工具 →</strong></a>
-</p>
-
-<p align="center">
   <a href="../README.md">English</a> ·
   <b>简体中文</b> ·
   <a href="README.zh-TW.md">繁體中文</a> ·
