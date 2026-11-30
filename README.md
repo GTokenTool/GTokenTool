@@ -87,8 +87,6 @@ Solana, Sui, Tron and TON each run on their own site with their own tool set, an
 - **Batch tools** — multisender, batch-generated wallets, and a sweeper that collects from many wallets into one. [Multisender](https://ton.gtokentool.com/send?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-multisender) · [Batch wallets](https://ton.gtokentool.com/send?tab=2&utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-batch-wallets) · [Batch sweep](https://ton.gtokentool.com/collection?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-sweeper)
 - **Liquidity** — create a STON.fi pool, add or remove liquidity, and burn LP tokens. [Create pool](https://ton.gtokentool.com/fluidity/create?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-create-pool) · [Add liquidity](https://ton.gtokentool.com/fluidity/add?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-add-liquidity) · [Remove liquidity](https://ton.gtokentool.com/fluidity/remove?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-remove-liquidity) · [Burn LP](https://ton.gtokentool.com/fluidity/burn?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton-burn-lp)
 
-> Tool coverage differs by chain: membership and bonding-curve tools run on BNB Chain mainnet only, and some batch tools are available on BNB Chain and Solana only. On a chain without a given tool the page stays browsable, but write actions are disabled with a prompt to switch.
-
 ## Get started
 
 1. **Connect a wallet** — MetaMask, OKX Wallet, TokenPocket, or a mobile wallet browser
