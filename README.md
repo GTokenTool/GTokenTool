@@ -49,7 +49,7 @@
 
 ## Docs
 
-- [Documentation](https://docs.gtokentool.com/) — step-by-step guides for every tool
+- [Documentation](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — step-by-step guides for every tool
 - [Contract source](https://github.com/Gtokentool/gtokentoolcontract) — Solidity contracts used by the platform
 - [AI Skills](https://github.com/Gtokentool/gtokentool-ai-skills) — agent skills for Binance Agentic Wallet
 
@@ -63,13 +63,13 @@
 
 | Area | Tools |
 | --- | --- |
-| Create | [Token creator](https://www.gtokentool.com/tokenfactory) · [Liquidity + first buy](https://www.gtokentool.com/createLiquidityAndBuy) · [Stablecoin swap](https://www.gtokentool.com/stableSwap) |
-| Manage | [Token console](https://www.gtokentool.com/managetokens) · [Holder snapshot](https://www.gtokentool.com/fwlist) · [Grow holders](https://www.gtokentool.com/increaseAddr) |
-| Liquidity & locks | [Add / remove liquidity](https://www.gtokentool.com/addliquidity) · [Token lock](https://www.gtokentool.com/tokenlock) · [LP lock](https://www.gtokentool.com/lplock) |
-| Batch tools | [Multisender](https://www.gtokentool.com/sendertoken) · [Batch NFTs](https://www.gtokentool.com/sendernft) · [Same-block bundle](https://www.gtokentool.com/bundle) |
-| Launch & stake | [IDO](https://www.gtokentool.com/idov2) · [IDO list](https://www.gtokentool.com/idov2/list) · [Staking](https://www.gtokentool.com/mining) · [NFT staking](https://www.gtokentool.com/pledgeNFT) |
-| Trading & volume | [Volume bots](https://www.gtokentool.com/bot) · [Flap](https://www.gtokentool.com/flap) · [Four](https://www.gtokentool.com/FourSell) |
-| NFT & inscriptions | [NFT creator](https://www.gtokentool.com/nft) · [Inscriptions](https://www.gtokentool.com/createInscription) |
+| Create | [Token creator](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=token-creator) · [Liquidity + first buy](https://www.gtokentool.com/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=liquidity-first-buy) · [Stablecoin swap](https://www.gtokentool.com/stableSwap?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=stablecoin-swap) |
+| Manage | [Token console](https://www.gtokentool.com/managetokens?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=token-console) · [Holder snapshot](https://www.gtokentool.com/fwlist?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=holder-snapshot) · [Grow holders](https://www.gtokentool.com/increaseAddr?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=grow-holders) |
+| Liquidity & locks | [Add / remove liquidity](https://www.gtokentool.com/addliquidity?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=add-remove-liquidity) · [Token lock](https://www.gtokentool.com/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=token-lock) · [LP lock](https://www.gtokentool.com/lplock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=lp-lock) |
+| Batch tools | [Multisender](https://www.gtokentool.com/sendertoken?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=multisender) · [Batch NFTs](https://www.gtokentool.com/sendernft?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=batch-nfts) · [Same-block bundle](https://www.gtokentool.com/bundle?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=same-block-bundle) |
+| Launch & stake | [IDO](https://www.gtokentool.com/idov2?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ido) · [IDO list](https://www.gtokentool.com/idov2/list?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ido-list) · [Staking](https://www.gtokentool.com/mining?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=staking) · [NFT staking](https://www.gtokentool.com/pledgeNFT?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=nft-staking) |
+| Trading & volume | [Volume bots](https://www.gtokentool.com/bot?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=volume-bots) · [Flap](https://www.gtokentool.com/flap?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=flap) · [Four](https://www.gtokentool.com/FourSell?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=four) |
+| NFT & inscriptions | [NFT creator](https://www.gtokentool.com/nft?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=nft-creator) · [Inscriptions](https://www.gtokentool.com/createInscription?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=inscriptions) |
 
 </details>
 
