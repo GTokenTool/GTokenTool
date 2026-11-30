@@ -61,26 +61,15 @@
 <details>
 <summary><strong>Full tool list</strong></summary>
 
-**Create**
-- [Token creator](https://www.gtokentool.com/tokenfactory) · [Liquidity + first buy](https://www.gtokentool.com/createLiquidityAndBuy) · [Stablecoin swap](https://www.gtokentool.com/stableSwap)
-
-**Manage**
-- [Token console](https://www.gtokentool.com/managetokens) · [Holder snapshot](https://www.gtokentool.com/fwlist) · [Grow holders](https://www.gtokentool.com/increaseAddr)
-
-**Liquidity & locks**
-- [Add / remove liquidity](https://www.gtokentool.com/addliquidity) · [Token lock](https://www.gtokentool.com/tokenlock) · [LP lock](https://www.gtokentool.com/lplock)
-
-**Batch tools**
-- [Multisender](https://www.gtokentool.com/sendertoken) · [Batch NFTs](https://www.gtokentool.com/sendernft) · [Same-block bundle](https://www.gtokentool.com/bundle)
-
-**Launch & stake**
-- [IDO](https://www.gtokentool.com/idov2) · [IDO list](https://www.gtokentool.com/idov2/list) · [Staking](https://www.gtokentool.com/mining) · [NFT staking](https://www.gtokentool.com/pledgeNFT)
-
-**Trading & volume**
-- [Volume management](https://www.gtokentool.com/bot) · [Flap](https://www.gtokentool.com/flap) · [Four](https://www.gtokentool.com/FourSell)
-
-**NFT & inscriptions**
-- [NFT creator](https://www.gtokentool.com/nft) · [Inscriptions](https://www.gtokentool.com/createInscription)
+| Area | Tools |
+| --- | --- |
+| Create | [Token creator](https://www.gtokentool.com/tokenfactory) · [Liquidity + first buy](https://www.gtokentool.com/createLiquidityAndBuy) · [Stablecoin swap](https://www.gtokentool.com/stableSwap) |
+| Manage | [Token console](https://www.gtokentool.com/managetokens) · [Holder snapshot](https://www.gtokentool.com/fwlist) · [Grow holders](https://www.gtokentool.com/increaseAddr) |
+| Liquidity & locks | [Add / remove liquidity](https://www.gtokentool.com/addliquidity) · [Token lock](https://www.gtokentool.com/tokenlock) · [LP lock](https://www.gtokentool.com/lplock) |
+| Batch tools | [Multisender](https://www.gtokentool.com/sendertoken) · [Batch NFTs](https://www.gtokentool.com/sendernft) · [Same-block bundle](https://www.gtokentool.com/bundle) |
+| Launch & stake | [IDO](https://www.gtokentool.com/idov2) · [IDO list](https://www.gtokentool.com/idov2/list) · [Staking](https://www.gtokentool.com/mining) · [NFT staking](https://www.gtokentool.com/pledgeNFT) |
+| Trading & volume | [Volume bots](https://www.gtokentool.com/bot) · [Flap](https://www.gtokentool.com/flap) · [Four](https://www.gtokentool.com/FourSell) |
+| NFT & inscriptions | [NFT creator](https://www.gtokentool.com/nft) · [Inscriptions](https://www.gtokentool.com/createInscription) |
 
 </details>
 
