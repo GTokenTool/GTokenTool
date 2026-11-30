@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-b-dark.png">
-    <img src="./assets/logo-b.png" alt="GTokenTool" width="120">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-c-dark.png">
+    <img src="./assets/logo-c.png" alt="GTokenTool" width="120">
   </picture>
 </p>
 
