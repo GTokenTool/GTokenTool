@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 <p align="center">
   <img src="../../assets/logo-b.png" alt="GTokenTool" width="120">
 </p>
@@ -118,3 +120,5 @@
 <p align="center">
   <sub>لأغراض المعلومات فقط؛ ليس نصيحة استثمارية. إطلاق الرموز وتداولها ينطوي على مخاطر.</sub>
 </p>
+
+</div>
