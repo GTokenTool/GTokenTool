@@ -45,7 +45,7 @@ GTokenTool là nền tảng không cần code để phát hành và vận hành 
 
 **Không phải EVM** — [Solana](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=solana) · [Sui](https://sui.gtokentool.com/vi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui) · [Tron](https://tron.gtokentool.com/vi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron) · [TON](https://ton.gtokentool.com/vi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton)
 
-> Mức độ công cụ khác nhau theo từng mạng: công cụ hội viên và bonding curve chỉ chạy trên mainnet BNB Chain, một số công cụ gửi hàng loạt chỉ có trên BNB Chain và Solana. Ở mạng không có công cụ, trang vẫn xem được nhưng thao tác ghi sẽ bị vô hiệu và nhắc chuyển mạng.
+> Mức độ công cụ khác nhau theo mạng: hội viên và bot volume, phát hành bonding curve (Flap / Four) và bundle cùng block chỉ chạy trên mainnet BNB Chain. Ở mạng không có công cụ, trang vẫn xem được nhưng nút thao tác bị vô hiệu và nhắc chuyển mạng.
 
 ![GTokenTool homepage](img/home-vi.jpg)
 

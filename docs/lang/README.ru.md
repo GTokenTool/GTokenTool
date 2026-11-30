@@ -45,7 +45,7 @@ GTokenTool — платформа без кода для запуска и ве�
 
 **Не EVM** — [Solana](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=solana) · [Sui](https://sui.gtokentool.com/ru?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui) · [Tron](https://tron.gtokentool.com/ru?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron) · [TON](https://ton.gtokentool.com/ru?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton)
 
-> Набор инструментов зависит от сети: инструменты членства и bonding curve работают только в мейннете BNB Chain, часть инструментов массовой отправки — только в BNB Chain и Solana. В сети без инструмента страница открывается, но операции записи отключаются с подсказкой сменить сеть.
+> Набор инструментов зависит от сети: членство и бот объёма, запуски на bonding curve (Flap / Four) и бандлы в одном блоке работают только в мейннете BNB Chain. В сети без инструмента страница открывается, но кнопки действий отключаются с подсказкой сменить сеть.
 
 ![GTokenTool homepage](img/home-ru.jpg)
 

@@ -45,7 +45,7 @@ GTokenTool はコード不要でトークンの発行と運用ができるプラ
 
 **非 EVM** — [Solana](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=solana) · [Sui](https://sui.gtokentool.com/ja?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui) · [Tron](https://tron.gtokentool.com/ja?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron) · [TON](https://ton.gtokentool.com/ja?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton)
 
-> チェーンによって使えるツールは異なります。メンバーシップと内盤（ボンディングカーブ）ツールは BNB Chain メインネットのみ、一部の一括送金ツールは BNB Chain と Solana のみで提供されます。未対応チェーンでもページは閲覧できますが、書き込み操作は無効になり、切り替えを促すメッセージが表示されます。
+> チェーンによって使えるツールは異なります。メンバーシップと出来高ボット、内盤（Flap / Four）、同一ブロックのバンドルは BNB Chain メインネットのみで提供されます。未対応チェーンでもページは閲覧できますが、主要な操作ボタンは無効になり、切り替えを促すメッセージが表示されます。
 
 ![GTokenTool homepage](img/home-ja.jpg)
 

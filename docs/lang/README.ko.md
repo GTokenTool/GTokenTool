@@ -45,7 +45,7 @@ GTokenTool은 코드 없이 토큰을 발행하고 운영하는 플랫폼입니�
 
 **비 EVM** — [Solana](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=solana) · [Sui](https://sui.gtokentool.com/ko?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui) · [Tron](https://tron.gtokentool.com/ko?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron) · [TON](https://ton.gtokentool.com/ko?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton)
 
-> 체인마다 제공되는 도구가 다릅니다. 멤버십과 본딩 커브(내부 마켓) 도구는 BNB Chain 메인넷에서만, 일부 대량 전송 도구는 BNB Chain과 Solana에서만 제공됩니다. 미지원 체인에서도 페이지는 볼 수 있지만 쓰기 작업은 비활성화되고 전환 안내가 표시됩니다.
+> 체인마다 제공되는 도구가 다릅니다. 멤버십과 거래량 봇, 본딩 커브 런치(Flap / Four), 동일 블록 번들은 BNB Chain 메인넷에서만 제공됩니다. 도구가 없는 체인에서도 페이지는 볼 수 있지만 주요 작업 버튼이 비활성화되고 네트워크 전환 안내가 표시됩니다.
 
 ![GTokenTool homepage](img/home-ko.jpg)
 

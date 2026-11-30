@@ -45,7 +45,7 @@ GTokenTool adalah platform tanpa koding untuk meluncurkan dan menjalankan token.
 
 **Non-EVM** — [Solana](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=solana) · [Sui](https://sui.gtokentool.com/id?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui) · [Tron](https://tron.gtokentool.com/id?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron) · [TON](https://ton.gtokentool.com/id?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton)
 
-> Cakupan alat berbeda per jaringan: alat membership dan bonding curve hanya berjalan di mainnet BNB Chain, sebagian alat kirim massal hanya di BNB Chain dan Solana. Di jaringan tanpa alat tersebut halaman tetap bisa dibuka, tetapi aksi tulis dinonaktifkan dengan ajakan ganti jaringan.
+> Cakupan berbeda per jaringan: membership dan bot volume, peluncuran bonding curve (Flap / Four), dan bundle blok sama hanya berjalan di mainnet BNB Chain. Di jaringan tanpa alat tersebut halaman tetap bisa dibuka, tetapi tombol aksi dinonaktifkan dengan ajakan ganti jaringan.
 
 ![GTokenTool homepage](img/home-id.jpg)
 

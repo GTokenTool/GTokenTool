@@ -45,7 +45,7 @@
 
 **غير EVM** — [Solana](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=solana) · [Sui](https://sui.gtokentool.com/ar?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui) · [Tron](https://tron.gtokentool.com/ar?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron) · [TON](https://ton.gtokentool.com/ar?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton)
 
-> تختلف الأدوات المتاحة حسب الشبكة: أدوات العضوية ومنحنى الربط (bonding curve) تعمل فقط على شبكة BNB Chain الرئيسية، وبعض أدوات الإرسال الجماعي متاحة فقط على BNB Chain وSolana. على شبكة لا تتوفر فيها الأداة تبقى الصفحة قابلة للتصفح لكن عمليات الكتابة تُعطَّل مع تنبيه لتغيير الشبكة.
+> تختلف الأدوات المتاحة حسب الشبكة: العضوية وبوت الحجم، وإطلاقات منحنى الربط (Flap / Four)، وحزم الكتلة نفسها تعمل فقط على شبكة BNB Chain الرئيسية. على شبكة لا تتوفر فيها الأداة تبقى الصفحة قابلة للتصفح، لكن أزرار الإجراءات تُعطَّل مع تنبيه لتغيير الشبكة.
 
 ![GTokenTool homepage](img/home-ar.jpg)
 

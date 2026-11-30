@@ -38,7 +38,7 @@ GTokenTool is a no-code platform for launching and running tokens on multiple ch
 
 **Non-EVM** — <a href="https://sol.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Solana</a> · <a href="https://sui.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Sui</a> · <a href="https://tron.gtokentool.com/en?utm_source=github&utm_medium=repo&utm_campaign=main_readme">Tron</a> · <a href="https://ton.gtokentool.com/en?utm_source=github&utm_medium=repo&utm_campaign=main_readme">TON</a>
 
-> BNB Chain is the primary network: membership and bonding-curve tools run on BNB Chain mainnet only. Some batch tools are available on BNB Chain and Solana only. On an unsupported chain the interface stays browsable, but write actions are disabled with a prompt to switch.
+> Tool coverage differs by chain: membership and the volume bot, bonding-curve launches (Flap / Four) and same-block bundles run on BNB Chain mainnet only. On a chain without a tool the page stays browsable, but the action buttons are disabled with a prompt to switch networks.
 
 ![GTokenTool homepage](docs/lang/img/home-en.jpg)
 

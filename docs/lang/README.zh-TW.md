@@ -45,7 +45,7 @@ GTokenTool 是一個免寫程式的代幣發行與營運平台。連接錢包、
 
 **非 EVM** — [Solana](https://sol.gtokentool.com/zh-TW?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=solana) · [Sui](https://sui.gtokentool.com/zh-TW?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui) · [Tron](https://tron.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron) · [TON](https://ton.gtokentool.com/zh-TW?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton)
 
-> 各鏈工具覆蓋不完全一致：會員與內盤工具僅在 BNB Chain 主網提供，部分批次工具僅在 BNB Chain 與 Solana 提供。不支援某工具的鏈上頁面仍可瀏覽，但寫入操作會被停用並提示切換網路。
+> 各鏈工具覆蓋不完全一致：會員與市值機器人、內盤（Flap / Four）、同區塊 Bundle 僅在 BNB Chain 主網提供。當前鏈不支援某工具時，頁面仍可瀏覽，但關鍵操作按鈕會被停用並提示切換網路。
 
 ![GTokenTool homepage](img/home-zh-TW.jpg)
 

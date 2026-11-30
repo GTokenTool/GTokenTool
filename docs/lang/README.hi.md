@@ -45,7 +45,7 @@ GTokenTool एक नो-कोड प्लेटफ़ॉर्म है ज�
 
 **नॉन-EVM** — [Solana](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=solana) · [Sui](https://sui.gtokentool.com/hi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui) · [Tron](https://tron.gtokentool.com/hi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron) · [TON](https://ton.gtokentool.com/hi?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton)
 
-> टूल की उपलब्धता चेन के हिसाब से अलग है: मेंबरशिप और बॉन्डिंग-कर्व टूल सिर्फ़ BNB Chain मेननेट पर चलते हैं, और कुछ बल्क सेंड टूल सिर्फ़ BNB Chain और Solana पर। जिस चेन पर टूल नहीं है वहां पेज खुलता रहता है, लेकिन राइट ऑपरेशन बंद रहते हैं और चेन बदलने का संकेत मिलता है।
+> कवरेज चेन के हिसाब से अलग है: मेंबरशिप और वॉल्यूम बॉट, बॉन्डिंग-कर्व लॉन्च (Flap / Four) और एक ही ब्लॉक के बंडल सिर्फ़ BNB Chain मेननेट पर चलते हैं। जिस चेन पर टूल नहीं है वहां पेज खुलता रहता है, लेकिन मुख्य एक्शन बटन बंद रहते हैं और चेन बदलने का संकेत मिलता है।
 
 ![GTokenTool homepage](img/home-hi.jpg)
 

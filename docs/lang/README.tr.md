@@ -45,7 +45,7 @@ GTokenTool, kod yazmadan token çıkarıp yönetebileceğin bir platformdur. Cü
 
 **EVM dışı** — [Solana](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=solana) · [Sui](https://sui.gtokentool.com/tr?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui) · [Tron](https://tron.gtokentool.com/tr?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron) · [TON](https://ton.gtokentool.com/tr?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton)
 
-> Araç kapsamı zincire göre değişir: üyelik ve bonding curve araçları yalnızca BNB Chain mainnet’te, bazı toplu gönderim araçları yalnızca BNB Chain ve Solana’da çalışır. Aracın olmadığı bir zincirde sayfa görüntülenebilir ama yazma işlemleri devre dışı kalır ve zincir değiştirme uyarısı çıkar.
+> Kapsam zincire göre değişir: üyelik ve hacim botu, bonding curve çıkışları (Flap / Four) ve aynı blok bundle’ları yalnızca BNB Chain mainnet’te çalışır. Aracın olmadığı zincirde sayfa görüntülenebilir, ancak işlem düğmeleri devre dışı kalır ve zincir değiştirme uyarısı çıkar.
 
 ![GTokenTool homepage](img/home-tr.jpg)
 

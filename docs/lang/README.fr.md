@@ -45,7 +45,7 @@ GTokenTool est une plateforme sans code pour lancer et gérer des tokens. Connec
 
 **Non-EVM** — [Solana](https://sol.gtokentool.com?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=solana) · [Sui](https://sui.gtokentool.com/fr?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sui) · [Tron](https://tron.gtokentool.com/fr?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=tron) · [TON](https://ton.gtokentool.com/fr?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=ton)
 
-> La couverture des outils varie selon le réseau : les outils membres et de bonding curve ne tournent que sur la mainnet BNB Chain, et certains outils d’envoi en masse uniquement sur BNB Chain et Solana. Sur un réseau sans l’outil, la page reste consultable, mais les actions d’écriture sont désactivées avec une invite de changement de réseau.
+> La couverture varie selon le réseau : l’abonnement et le bot de volume, les lancements en bonding curve (Flap / Four) et les bundles au même bloc ne tournent que sur la mainnet BNB Chain. Sur un réseau sans l’outil, la page reste consultable, mais les boutons d’action sont désactivés avec une invite de changement de réseau.
 
 ![GTokenTool homepage](img/home-fr.jpg)
 
