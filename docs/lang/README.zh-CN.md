@@ -51,6 +51,15 @@ GTokenTool 是一个无需写代码的代币发行与运营平台。连接钱包
 
 > 各链工具覆盖不完全一致：会员与市值机器人、内盘（Flap / Four）、同区块 Bundle 仅在 BNB Chain 主网提供。当前链不支持某工具时，页面仍可浏览，但关键操作按钮会被禁用并提示切换网络。
 
+## GTokenTool-Solana
+
+Solana 有独立站点 [sol.gtokentool.com](https://sol.gtokentool.com/zh-CN?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-block)，从发币到做市一整套工具：
+
+- **发币** — 标准 SPL、Token-2022 税币、持币分红；支持靓号地址与克隆现有代币。[代币创建](https://sol.gtokentool.com/zh-CN/Token/createToken?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-token-create) [靓号](https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-vanity) [克隆](https://sol.gtokentool.com/zh-CN/Token/cloneToken?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-clone)
+- **内盘与 Pump** — Pump / Letsbonk 捆绑发币、一键买卖、新地址买入、迁移后买入。[Pump 工具](https://sol.gtokentool.com/zh-CN/pump/bundle?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-pump-bundle)
+- **分发** — 批量转账、多钱包互转、归集、批量建钱包、迁移资产。[批量转账](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-batch-transfer)
+- **跟卖与风控** — 定向买入、自动冻结、快捷冻结、跟卖机器人。[跟卖机器人](https://sol.gtokentool.com/zh-CN/market/followUpSell?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-copy-sell) [定向买入](https://sol.gtokentool.com/zh-CN/market/buyToDesignatedAddress?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-target-buy)
+- **市值机器人** — Raydium、Pump.fun、Jup、Letsbonk，另有防夹刷量与多线程卖出。[市值机器人](https://sol.gtokentool.com/zh-CN/market/jupMarket?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-volume)
 ![GTokenTool homepage](img/home-zh-CN.jpg)
 
 ## 各链工具
