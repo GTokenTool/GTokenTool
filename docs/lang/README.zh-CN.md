@@ -60,6 +60,7 @@ Solana 有独立站点 [sol.gtokentool.com](https://sol.gtokentool.com/zh-CN?utm
 - **分发** — 批量转账、多钱包互转、归集、批量建钱包、迁移资产。[批量转账](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-batch-transfer)
 - **跟卖与风控** — 定向买入、自动冻结、快捷冻结、跟卖机器人。[跟卖机器人](https://sol.gtokentool.com/zh-CN/market/followUpSell?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-copy-sell) [定向买入](https://sol.gtokentool.com/zh-CN/market/buyToDesignatedAddress?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-target-buy)
 - **市值机器人** — Raydium、Pump.fun、Jup、Letsbonk，另有防夹刷量与多线程卖出。[市值机器人](https://sol.gtokentool.com/zh-CN/market/jupMarket?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=sol-volume)
+
 ![GTokenTool homepage](img/home-zh-CN.jpg)
 
 ## 各链工具
