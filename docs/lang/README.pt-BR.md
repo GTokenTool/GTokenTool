@@ -110,29 +110,30 @@ A tarifa da plataforma aparece por rede e modelo na página de lançamento, ante
 
 ## Perguntas frequentes
 
-**Preciso saber programar para lançar um token?**
+**Como lanço um token na BSC?**
 
-Não. Conecte a carteira, escolha rede e modelo, preencha nome e supply e confirme na carteira.
+Conecte a carteira, escolha BSC e um modelo, preencha nome e supply e confirme na carteira. As outras redes EVM usam o mesmo fluxo; Solana tem site próprio. [Lançar um token](https://www.gtokentool.com/pt-BR/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-launch)
 
-**Quanto custa?**
+**Quanto custa lançar um token?**
 
-A tarifa varia por rede e modelo e aparece na página de lançamento; o gas da rede é à parte.
+A tarifa depende da rede e do modelo e aparece na página de lançamento; o gas da rede é à parte.
 
-**Criar um token é o mesmo que listar numa exchange?**
+**Como adiciono liquidez e começo a negociar?**
 
-Não. Lançar apenas faz o deploy do contrato; para negociar é preciso criar o pool e adicionar liquidez, e a listagem depende da exchange.
+Depois do deploy, abra a ferramenta de pool, escolha seu token e uma moeda de cotação como BNB ou USDT, e adicione a primeira compra junto com a liquidez. O par já pode ser negociado na PancakeSwap e outras DEX. [Criar um pool](https://www.gtokentool.com/pt-BR/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-pool)
 
 **Posso mudar nome ou logo depois?**
 
 Sim, nome, símbolo e logo no console do token. Taxas e recompensas ficam definidas no deploy na maioria dos modelos.
 
+**Como travo tokens ou LP?**
+
+Abra a ferramenta de bloqueio, escolha o token ou LP, defina a data de desbloqueio e confirme. A data fica on-chain e é verificável. [Ferramenta de bloqueio](https://www.gtokentool.com/pt-BR/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)
+
 **Onde está o código do contrato?**
 
 O [repositório de contratos](https://github.com/GTokenTool/GTokenTool-Contract) publica os contratos Solidity; os endereços são verificáveis no explorer.
 
-**Meu token está travado, e agora?**
-
-O bloqueio só se aplica aos seus próprios tokens e LP. A data fica on-chain e a [ferramenta de bloqueio](https://www.gtokentool.com/pt-BR/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) mostra a situação.
 ## Documentação
 
 - [Guias](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — passo a passo de cada ferramenta

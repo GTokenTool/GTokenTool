@@ -110,29 +110,29 @@ Solana、Sui、Tron、TON 各自有独立站点和工具集，其中 Solana 覆�
 
 ## 常见问题
 
-**不会写代码也能发币吗？**
+**BSC 怎么发币？**
 
-可以。连接钱包、选链和模板、填名称与总量，然后在钱包里确认部署即可，全程不需要写合约代码。
+连接钱包、选 BSC 和代币模板、填名称和总量，在钱包里确认即可。其他 EVM 链同一套流程，Solana、Sui、Tron、TON 在各自站点操作。[去发币](https://www.gtokentool.com/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-launch)
 
-**一个币发出来要多少钱？**
+**发币要多少钱？**
 
-平台服务费随链和模板不同，发币页会实时报价；另外需要自己支付所在链的 gas。
+平台服务费按链和模板在发币页显示，另外需自付链上 gas。
 
-**创建代币和「上交易所」是一回事吗？**
+**发币后怎么加池开盘？**
 
-不是。发币只是把合约部署到链上；能不能交易要看你自己建池加流动性，是否上交易所则由交易所决定。
+部署完成后打开建池工具，选你的代币和一个报价币（如 BNB / USDT），可同时完成首次买入并注入流动性，建池后就能在 PancakeSwap 等 DEX 交易。[去建池](https://www.gtokentool.com/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-pool)
 
-**发完之后还能改名字或图标吗？**
+**发币后能改名字和图标吗？**
 
-可以在代币管理里更新名称、符号和图标；税率、分红等机制参数绝大多数在部署时就确定，改不了。
+可以，名称、符号和图标在代币管理里改；税率、分红等参数多数在部署时确定。
 
-**合约源码在哪里能看到？**
+**怎么锁仓 / 锁池？**
 
-[contract 仓库](https://github.com/GTokenTool/GTokenTool-Contract) 公开了平台在用的 Solidity 合约，部署后也可以在区块浏览器核对。
+打开锁仓工具，选代币或 LP、设置解锁时间并确认，解锁时间上链可查。[去锁仓](https://www.gtokentool.com/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)
 
-**代币被锁住了怎么办？**
+**代币合约源码在哪看？**
 
-锁仓只作用于你自己的代币和 LP，解锁时间写在链上；[锁仓工具](https://www.gtokentool.com/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) 可以查到当前状态。
+[contract 仓库](https://github.com/GTokenTool/GTokenTool-Contract) 公开了平台在用的 Solidity 合约，部署后也可在区块浏览器核对。
 
 ## 文档
 

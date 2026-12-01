@@ -110,29 +110,30 @@ Solana、Sui、Tron、TON はそれぞれ専用サイトと独自のツール群
 
 ## よくある質問
 
-**コードを書けなくても発行できますか？**
+**BSC でトークンを発行するには？**
 
-はい。ウォレット接続、チェーンとテンプレートの選択、名前と供給量の入力だけです。
+ウォレットを接続し、BSC とテンプレートを選び、名前と供給量を入力してウォレットで確認します。他の EVM チェーンも同じ流れ、Solana などは各サイトで操作します。[トークンを発行](https://www.gtokentool.com/ja/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-launch)
 
 **発行費用はいくらですか？**
 
-プラットフォーム手数料はチェーンとテンプレートで変わり、発行ページに表示されます。ネットワーク手数料も別途必要です。
+プラットフォーム手数料はチェーンとテンプレートごとに発行ページに表示され、ネットワーク手数料は別途かかります。
 
-**トークン作成と取引所上場は同じですか？**
+**発行後に流動性を追加して取引を始めるには？**
 
-いいえ。作成はコントラクトのデプロイのみで、取引には自分でプールを作り流動性を追加する必要があります。
+デプロイ後にプール作成ツールを開き、自分のトークンと BNB や USDT などのクォート通貨を選び、初回購入と流動性を同時に追加します。作成後すぐ DEX で取引できます。[プールを作成](https://www.gtokentool.com/ja/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-pool)
 
-**発行後に名前やアイコンは変更できますか？**
+**発行後に名前やアイコンを変更できますか？**
 
-名前・シンボル・アイコンはトークンコンソールで変更できます。税率や分配などは多くのテンプレートでデプロイ時に確定します。
+はい。名前・シンボル・アイコンはトークンコンソールで変更できます。税率や分配は多くのテンプレートでデプロイ時に確定します。
+
+**トークンや LP をロックするには？**
+
+ロックツールでトークンまたは LP を選び、解除時刻を設定して確認します。解除時刻はオンチェーンで確認できます。[ロックツール](https://www.gtokentool.com/ja/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)
 
 **コントラクトのソースはどこにありますか？**
 
 [contract リポジトリ](https://github.com/GTokenTool/GTokenTool-Contract) で Solidity を公開しています。
 
-**トークンがロックされた場合は？**
-
-ロックは自分のトークンと LP にのみ適用され、解除時刻はオンチェーンです。[ロックツール](https://www.gtokentool.com/ja/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)で状態を確認できます。
 ## ドキュメント
 
 - [使い方ガイド](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — ツールごとの手順

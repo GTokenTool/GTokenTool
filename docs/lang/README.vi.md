@@ -110,29 +110,30 @@ Phí nền tảng hiển thị theo từng mạng và mẫu ngay trên trang ph�
 
 ## Câu hỏi thường gặp
 
-**Có cần biết code để phát hành token không?**
+**Làm sao phát hành token trên BSC?**
 
-Không. Kết nối ví, chọn mạng và mẫu, điền tên và nguồn cung rồi xác nhận.
+Kết nối ví, chọn BSC và mẫu token, điền tên và nguồn cung rồi xác nhận trong ví. Các mạng EVM khác cùng quy trình; Solana có trang riêng. [Phát hành token](https://www.gtokentool.com/vi/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-launch)
 
-**Chi phí bao nhiêu?**
+**Phát hành token tốn bao nhiêu?**
 
-Phí nền tảng tùy mạng và mẫu, hiển thị ngay trên trang phát hành; gas mạng tính riêng.
+Phí nền tảng tùy mạng và mẫu, hiển thị trên trang phát hành; gas mạng tính riêng.
 
-**Tạo token có giống lên sàn không?**
+**Thêm thanh khoản và bắt đầu giao dịch thế nào?**
 
-Không. Phát hành chỉ triển khai hợp đồng; muốn giao dịch phải tự tạo pool và thêm thanh khoản, việc lên sàn do sàn quyết định.
+Sau khi deploy, mở công cụ tạo pool, chọn token của bạn và đồng định giá như BNB hoặc USDT, thêm lệnh mua đầu tiên cùng thanh khoản. Cặp giao dịch ngay trên PancakeSwap và các DEX khác. [Tạo pool](https://www.gtokentool.com/vi/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-pool)
 
 **Phát hành xong có đổi tên hay logo được không?**
 
-Được, tại bảng điều khiển token. Thuế và thưởng với phần lớn mẫu được cố định khi triển khai.
+Được, tên, ký hiệu và logo tại bảng điều khiển token. Thuế và thưởng với phần lớn mẫu cố định khi triển khai.
+
+**Làm sao khóa token hoặc LP?**
+
+Mở công cụ khóa, chọn token hoặc LP, đặt thời gian mở khóa và xác nhận. Thời gian ghi trên chuỗi, kiểm tra được. [Công cụ khóa](https://www.gtokentool.com/vi/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)
 
 **Mã nguồn hợp đồng ở đâu?**
 
-[Kho contract](https://github.com/GTokenTool/GTokenTool-Contract) công bố hợp đồng Solidity; địa chỉ kiểm tra được trên explorer.
+[Kho contract](https://github.com/GTokenTool/GTokenTool-Contract) công bố hợp đồng Solidity; địa chỉ kiểm tra trên explorer.
 
-**Token của tôi bị khóa thì sao?**
-
-Khóa chỉ áp dụng cho token và LP của chính bạn. Thời gian mở khóa ghi trên chuỗi, [công cụ khóa](https://www.gtokentool.com/vi/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) hiển thị trạng thái.
 ## Tài liệu
 
 - [Hướng dẫn](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — từng bước cho mọi công cụ

@@ -110,29 +110,30 @@ De platformkosten staan per chain en template op de lanceerpagina — vóór het
 
 ## Veelgestelde vragen
 
-**Moet ik kunnen programmeren om een token te lanceren?**
+**Hoe lanceer ik een token op BSC?**
 
-Nee. Verbind een wallet, kies chain en template, vul naam en supply in en bevestig.
+Verbind een wallet, kies BSC en een template, vul naam en supply in en bevestig. Andere EVM-chains werken hetzelfde; Solana heeft een eigen site. [Token lanceren](https://www.gtokentool.com/nl/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-launch)
 
-**Wat kost het?**
+**Wat kost een token lanceren?**
 
-De platformkosten verschillen per chain en template en staan op de lanceerpagina; netwerkgas is apart.
+De kosten hangen af van chain en template en staan op de lanceerpagina; netwerkgas komt apart.
 
-**Is een token maken hetzelfde als een beursnotering?**
+**Hoe voeg ik liquiditeit toe en start ik handel?**
 
-Nee. Lanceren deployt alleen het contract; om te handelen maak je een pool met liquiditeit, notering bepaalt de beurs.
+Open na het deployen de pool-tool, kies je token en een quote-valuta zoals BNB of USDT, en voeg de eerste aankoop samen met liquiditeit toe. Het paar is direct verhandelbaar op PancakeSwap en andere DEX’en. [Pool maken](https://www.gtokentool.com/nl/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-pool)
 
 **Kan ik naam of logo later wijzigen?**
 
 Ja, naam, symbool en logo in de token-console. Belasting- en beloningsparameters liggen bij de meeste templates vast bij deploy.
 
+**Hoe vergrendel ik tokens of LP?**
+
+Open de lock-tool, kies token of LP, stel de ontgrendeltijd in en bevestig. De tijd staat on-chain en is controleerbaar. [Lock-tool](https://www.gtokentool.com/nl/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)
+
 **Waar staat de contractbroncode?**
 
 De [contract-repository](https://github.com/GTokenTool/GTokenTool-Contract) publiceert de Solidity-contracten; adressen zijn te checken in de explorer.
 
-**Mijn tokens zijn vergrendeld — wat nu?**
-
-Locks gelden alleen voor je eigen tokens en LP. De ontgrendeltijd staat on-chain en de [lock-tool](https://www.gtokentool.com/nl/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) toont de status.
 ## Documentatie
 
 - [Handleidingen](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — stap voor stap per tool

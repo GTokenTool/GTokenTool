@@ -110,29 +110,30 @@ Platform ücreti zincir ve şablona göre çıkış sayfasında gösterilir; cü
 
 ## Sık sorulan sorular
 
-**Token çıkarmak için kod bilmem gerekiyor mu?**
+**BSC’de token nasıl çıkarılır?**
 
-Hayır. Cüzdanı bağla, zincir ve şablonu seç, ad ve arzı gir, onayla.
+Cüzdanı bağla, BSC ve bir şablon seç, ad ve arzı gir, cüzdanda onayla. Diğer EVM zincirleri aynı akış; Solana’nın kendi sitesi var. [Token çıkar](https://www.gtokentool.com/tr/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-launch)
 
-**Ne kadar tutar?**
+**Token çıkarmak ne kadar tutar?**
 
-Platform ücreti zincire ve şablona göre değişir ve çıkış sayfasında gösterilir; ağ gas ücreti ayrıdır.
+Ücret zincire ve şablona göre değişir ve çıkış sayfasında gösterilir; ağ gas ücreti ayrıdır.
 
-**Token oluşturmak borsaya kote olmak mı?**
+**Likidite nasıl eklenir ve işlem nasıl başlar?**
 
-Hayır. Çıkış yalnızca kontratı yayınlar; işlem için havuz açıp likidite eklemek gerekir, kotasyon borsaya bağlıdır.
+Deploy sonrası havuz aracını aç, tokenını ve BNB veya USDT gibi fiyat para birimini seç, ilk alımı likiditeyle birlikte ekle. Parite PancakeSwap ve diğer DEX’lerde hemen işlem görür. [Havuz oluştur](https://www.gtokentool.com/tr/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-pool)
 
-**Sonradan ad veya logoyu değiştirebilir miyim?**
+**Sonradan ad veya logo değişir mi?**
 
-Ad, sembol ve logoyu token konsolundan değiştirebilirsiniz. Vergi ve ödül parametreleri çoğu şablonda çıkışta sabitlenir.
+Evet, ad, sembol ve logo token konsolundan. Vergi ve ödül parametreleri çoğu şablonda çıkışta sabitlenir.
+
+**Token veya LP nasıl kilitlenir?**
+
+Kilit aracını aç, token veya LP seç, açılış zamanını ayarla ve onayla. Zaman zincir üstünde doğrulanabilir. [Kilit aracı](https://www.gtokentool.com/tr/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)
 
 **Kontrat kaynak kodu nerede?**
 
 [contract deposu](https://github.com/GTokenTool/GTokenTool-Contract) Solidity kontratlarını yayınlar; adresler explorer’da doğrulanabilir.
 
-**Tokenlarım kilitli, ne yapmalıyım?**
-
-Kilitler yalnızca kendi tokenlarınız ve LP için geçerlidir. Açılış zamanı zincir üstünde; [kilit aracı](https://www.gtokentool.com/tr/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) durumu gösterir.
 ## Dokümantasyon
 
 - [Kılavuzlar](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — her araç için adım adım

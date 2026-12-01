@@ -110,29 +110,30 @@ Biaya platform ditampilkan per jaringan dan template di halaman peluncuran, sebe
 
 ## Pertanyaan umum
 
-**Perlu bisa coding untuk meluncurkan token?**
+**Bagaimana meluncurkan token di BSC?**
 
-Tidak. Hubungkan wallet, pilih jaringan dan template, isi nama dan supply, lalu konfirmasi.
+Hubungkan wallet, pilih BSC dan template, isi nama dan supply lalu konfirmasi. Jaringan EVM lain sama alurnya; Solana punya situs sendiri. [Luncurkan token](https://www.gtokentool.com/id/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-launch)
 
-**Berapa biayanya?**
+**Berapa biaya meluncurkan token?**
 
-Biaya platform berbeda per jaringan dan template dan tampil di halaman peluncuran; gas jaringan terpisah.
+Biaya platform tergantung jaringan dan template dan tampil di halaman peluncuran; gas jaringan terpisah.
 
-**Membuat token sama dengan listing di exchange?**
+**Bagaimana menambah likuiditas dan mulai trading?**
 
-Bukan. Peluncuran hanya men-deploy kontrak; untuk trading perlu membuat pool dan menambah likuiditas, listing ditentukan exchange.
+Setelah deploy, buka alat pool, pilih token Anda dan mata uang acuan seperti BNB atau USDT, lalu tambahkan pembelian pertama bersama likuiditas. Pasangan langsung bisa diperdagangkan di PancakeSwap dan DEX lain. [Buat pool](https://www.gtokentool.com/id/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-pool)
 
 **Bisakah nama atau logo diubah setelahnya?**
 
 Bisa, nama, simbol dan logo di konsol token. Pajak dan reward pada sebagian besar template terkunci saat deploy.
 
+**Bagaimana mengunci token atau LP?**
+
+Buka alat kunci, pilih token atau LP, atur waktu buka dan konfirmasi. Waktu tercatat on-chain dan bisa diverifikasi. [Alat kunci](https://www.gtokentool.com/id/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)
+
 **Di mana source kontraknya?**
 
 [Repo kontrak](https://github.com/GTokenTool/GTokenTool-Contract) mempublikasikan kontrak Solidity; alamat bisa dicek di explorer.
 
-**Token saya terkunci, bagaimana?**
-
-Kunci hanya berlaku untuk token dan LP milik Anda. Waktu buka tercatat on-chain, [alat kunci](https://www.gtokentool.com/id/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) menampilkan status.
 ## Dokumentasi
 
 - [Panduan](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — langkah demi langkah untuk tiap alat

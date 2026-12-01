@@ -110,29 +110,30 @@ Les frais de plateforme sont affichés par chaîne et par modèle sur la page de
 
 ## FAQ
 
-**Faut-il savoir coder pour lancer un token ?**
+**Comment lancer un token sur BSC ?**
 
-Non. Connectez un portefeuille, choisissez la chaîne et le modèle, renseignez nom et supply, puis confirmez.
+Connectez un portefeuille, choisissez BSC et un modèle, renseignez nom et supply, puis confirmez. Les autres chaînes EVM suivent le même flux ; Solana a son propre site. [Lancer un token](https://www.gtokentool.com/fr/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-launch)
 
-**Combien cela coûte-t-il ?**
+**Combien coûte un lancement ?**
 
-Les frais varient selon la chaîne et le modèle et s’affichent sur la page de lancement ; le gas réseau s’ajoute.
+Les frais dépendent de la chaîne et du modèle et s’affichent sur la page de lancement ; le gas réseau s’ajoute.
 
-**Créer un token, est-ce la même chose qu’une cotation en exchange ?**
+**Comment ajouter de la liquidité et commencer à trader ?**
 
-Non. Lancer déploie un contrat ; pour trader, il faut créer un pool et ajouter de la liquidité, et la cotation dépend de l’exchange.
+Après le déploiement, ouvrez l’outil pool, choisissez votre token et une devise de cotation comme BNB ou USDT, et ajoutez le premier achat avec la liquidité. Le pair est tradable immédiatement sur PancakeSwap et d’autres DEX. [Créer un pool](https://www.gtokentool.com/fr/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-pool)
 
 **Peut-on changer le nom ou le logo après ?**
 
 Oui, nom, symbole et logo dans la console du token. Taxes et récompenses sont fixées au déploiement pour la plupart des modèles.
 
+**Comment verrouiller des tokens ou du LP ?**
+
+Ouvrez l’outil de verrouillage, choisissez le token ou le LP, réglez la date de déverrouillage et confirmez. La date est on-chain et vérifiable. [Outil de verrouillage](https://www.gtokentool.com/fr/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)
+
 **Où trouver le code du contrat ?**
 
 Le [dépôt des contrats](https://github.com/GTokenTool/GTokenTool-Contract) publie les contrats Solidity ; les adresses se vérifient sur l’explorateur.
 
-**Mon token est verrouillé, que faire ?**
-
-Les verrouillages ne portent que sur vos propres tokens et LP. La date est on-chain et l’[outil de verrouillage](https://www.gtokentool.com/fr/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) affiche l’état.
 ## Documentation
 
 - [Guides](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — pas à pas pour chaque outil

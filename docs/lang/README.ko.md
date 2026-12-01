@@ -110,29 +110,30 @@ Solana, Sui, Tron, TON은 각각 별도 사이트와 도구 세트를 운영하�
 
 ## 자주 묻는 질문
 
-**코딩 없이 토큰을 만들 수 있나요?**
+**BSC에서 토큰은 어떻게 만드나요?**
 
-네. 지갑을 연결하고 체인과 템플릿을 고른 뒤 이름과 공급량을 입력하면 됩니다.
+지갑을 연결하고 BSC와 템플릿을 고른 뒤 이름과 공급량을 입력하고 지갑에서 확인하면 됩니다. 다른 EVM 체인도 같은 흐름이고 Solana 등은 각 사이트에서 진행합니다. [토큰 만들기](https://www.gtokentool.com/ko/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-launch)
 
-**비용은 얼마인가요?**
+**토큰 발행 비용은 얼마인가요?**
 
-플랫폼 수수료는 체인과 템플릿마다 다르며 발행 페이지에 표시됩니다. 네트워크 가스는 별도입니다.
+플랫폼 수수료는 체인과 템플릿에 따라 발행 페이지에 표시되고, 네트워크 가스는 별도입니다.
 
-**토큰 생성과 거래소 상장은 같은 건가요?**
+**발행 후 유동성을 추가하고 거래를 시작하려면?**
 
-아니요. 생성은 컨트랙트 배포일 뿐이고, 거래하려면 직접 풀을 만들고 유동성을 추가해야 합니다.
+배포 후 풀 생성 도구에서 내 토큰과 BNB·USDT 같은 기초 자산을 고르고 첫 매수와 유동성을 함께 넣습니다. 생성 즉시 DEX에서 거래됩니다. [풀 만들기](https://www.gtokentool.com/ko/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-pool)
 
 **발행 후 이름이나 아이콘을 바꿀 수 있나요?**
 
-이름·심볼·아이콘은 토큰 콘솔에서 바꿀 수 있습니다. 세금과 보상 파라미터는 대부분 배포 시 확정됩니다.
+네. 이름·심볼·아이콘은 토큰 콘솔에서 바꿀 수 있습니다. 세금과 보상은 대부분 배포 시 확정됩니다.
+
+**토큰이나 LP는 어떻게 잠그나요?**
+
+락업 도구에서 토큰 또는 LP를 고르고 해제 시각을 설정해 확인하면 됩니다. 해제 시각은 온체인에 기록됩니다. [락업 도구](https://www.gtokentool.com/ko/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)
 
 **컨트랙트 소스는 어디서 볼 수 있나요?**
 
 [contract 저장소](https://github.com/GTokenTool/GTokenTool-Contract)에 Solidity 소스가 공개되어 있습니다.
 
-**토큰이 잠겨 있으면 어떻게 하나요?**
-
-락업은 본인의 토큰과 LP에만 적용되며 해제 시각은 온체인에 기록됩니다. [락업 도구](https://www.gtokentool.com/ko/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)에서 상태를 확인하세요.
 ## 문서
 
 - [사용 가이드](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — 도구별 단계 안내

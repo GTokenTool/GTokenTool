@@ -110,29 +110,30 @@ Die Plattformgebühr wird pro Chain und Template auf der Launch-Seite angezeigt 
 
 ## Häufige Fragen
 
-**Brauche ich Programmierung, um einen Token zu starten?**
+**Wie starte ich einen Token auf BSC?**
 
-Nein. Wallet verbinden, Chain und Template wählen, Name und Supply eintragen, dann bestätigen.
+Wallet verbinden, BSC und ein Template wählen, Name und Supply eintragen, dann im Wallet bestätigen. Andere EVM-Chains laufen gleich; Solana u. a. haben eigene Seiten. [Token starten](https://www.gtokentool.com/de/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-launch)
 
-**Was kostet es?**
+**Was kostet ein Token-Launch?**
 
-Die Plattformgebühr hängt von Chain und Template ab und steht auf der Launch-Seite; Netzgeld kommt dazu.
+Die Gebühr hängt von Chain und Template ab und steht auf der Launch-Seite; Netzgeld kommt dazu.
 
-**Ist Token-Erstellung dasselbe wie ein Exchange-Listing?**
+**Wie füge ich Liquidität hinzu und starte den Handel?**
 
-Nein. Der Launch deployt nur den Vertrag; für Handel braucht es einen Pool mit Liquidität, über ein Listing entscheidet die Börse.
+Nach dem Deploy das Pool-Tool öffnen, eigenen Token und eine Quote-Währung wie BNB oder USDT wählen und den Erstkauf zusammen mit Liquidität hinzufügen. Das Paar ist sofort auf PancakeSwap und anderen DEXen handelbar. [Pool erstellen](https://www.gtokentool.com/de/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-pool)
 
 **Kann ich Name oder Logo später ändern?**
 
 Ja, Name, Symbol und Logo in der Token-Konsole. Steuer- und Reward-Parameter sind bei den meisten Templates beim Deploy fixiert.
 
+**Wie sperre ich Token oder LP?**
+
+Lock-Tool öffnen, Token oder LP wählen, Freigabezeit setzen und bestätigen. Die Zeit steht on-chain und ist prüfbar. [Lock-Tool](https://www.gtokentool.com/de/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)
+
 **Wo ist der Vertragsquellcode?**
 
 Das [Contract-Repository](https://github.com/GTokenTool/GTokenTool-Contract) veröffentlicht die Solidity-Verträge; Adressen lassen sich im Explorer prüfen.
 
-**Mein Token ist gesperrt — was nun?**
-
-Locks betreffen nur eigene Token und LP. Die Freigabezeit steht on-chain, das [Lock-Tool](https://www.gtokentool.com/de/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) zeigt den Status.
 ## Dokumentation
 
 - [Anleitungen](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — Schritt für Schritt für jedes Tool

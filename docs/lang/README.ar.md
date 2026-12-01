@@ -110,29 +110,30 @@
 
 ## الأسئلة الشائعة
 
-**هل أحتاج إلى برمجة لإطلاق رمز؟**
+**كيف أطلق رمزاً على BSC؟**
 
-لا. اربط المحفظة، اختر الشبكة والقالب، أدخل الاسم والمعروض ثم أكّد.
+اربط المحفظة، اختر BSC وقالباً، أدخل الاسم والمعروض ثم أكّد في المحفظة. بقية شبكات EVM بالطريقة نفسها، ولـ Solana موقعها الخاص. [إطلاق رمز](https://www.gtokentool.com/ar/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-launch)
 
-**كم تبلغ التكلفة؟**
+**كم تكلفة إطلاق رمز؟**
 
-تختلف رسوم المنصة حسب الشبكة والقالب وتظهر على صفحة الإطلاق؛ غاز الشبكة منفصل.
+تختلف الرسوم حسب الشبكة والقالب وتظهر على صفحة الإطلاق؛ غاز الشبكة منفصل.
 
-**هل إنشاء رمز مثل الإدراج في منصة تداول؟**
+**كيف أضيف السيولة وأبدأ التداول؟**
 
-لا. الإطلاق ينشر العقد فقط؛ للتداول تحتاج إنشاء مجمع وإضافة سيولة، والإدراج تقرره المنصة.
+بعد النشر افتح أداة المجمع، اختر رمزك وعملة تسعير مثل BNB أو USDT، وأضف أول عملية شراء مع السيولة. يصبح الزوج قابلاً للتداول فوراً على PancakeSwap وغيرها. [إنشاء مجمع](https://www.gtokentool.com/ar/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-pool)
 
 **هل يمكن تغيير الاسم أو الشعار لاحقاً؟**
 
 نعم، الاسم والرمز والشعار من لوحة الرمز. الضرائب والمكافآت تُثبَّت عند النشر في معظم القوالب.
 
+**كيف أقفل الرموز أو LP؟**
+
+افتح أداة القفل، اختر الرمز أو LP، حدّد وقت الفتح وأكّد. الوقت مسجّل على السلسلة وقابل للتحقق. [أداة القفل](https://www.gtokentool.com/ar/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)
+
 **أين كود العقد؟**
 
 [مستودع العقود](https://github.com/GTokenTool/GTokenTool-Contract) ينشر عقود Solidity؛ ويمكن التحقق من العناوين في المستكشف.
 
-**رموزي مقفلة، ماذا أفعل؟**
-
-الأقفال تخص رموزك وLP فقط. وقت الفتح مسجّل على السلسلة و[أداة القفل](https://www.gtokentool.com/ar/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) تعرض الحالة.
 ## التوثيق
 
 - [الأدلة](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — خطوة بخطوة لكل أداة

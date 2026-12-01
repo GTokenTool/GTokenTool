@@ -110,29 +110,30 @@ La tarifa de plataforma se muestra por red y plantilla en la página de lanzamie
 
 ## Preguntas frecuentes
 
-**¿Necesito saber programar para lanzar un token?**
+**¿Cómo lanzo un token en BSC?**
 
-No. Conecta una cartera, elige red y plantilla, completa nombre y suministro y confirma en la cartera.
+Conecta una cartera, elige BSC y una plantilla, completa nombre y suministro y confirma en la cartera. Las demás redes EVM usan el mismo flujo; Solana y las demás tienen su propio sitio. [Lanzar un token](https://www.gtokentool.com/es/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-launch)
 
-**¿Cuánto cuesta?**
+**¿Cuánto cuesta lanzar un token?**
 
 La tarifa depende de la red y la plantilla y aparece en la página de lanzamiento; además pagas el gas de la red.
 
-**¿Crear un token es lo mismo que cotizar en un exchange?**
+**¿Cómo añado liquidez y empiezo a operar?**
 
-No. Lanzar despliega el contrato; para operar hay que crear un pool y añadir liquidez, y el listado lo decide cada exchange.
+Tras desplegar, abre la herramienta de pool, elige tu token y una moneda de cotización como BNB o USDT, y añade la primera compra junto con la liquidez. El par se puede operar en PancakeSwap y otros DEX al instante. [Crear un pool](https://www.gtokentool.com/es/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-pool)
 
 **¿Puedo cambiar el nombre o el logo después?**
 
 Sí, nombre, símbolo y logo desde la consola del token. Los impuestos y recompensas quedan fijados al desplegar en la mayoría de plantillas.
 
+**¿Cómo bloqueo tokens o LP?**
+
+Abre la herramienta de bloqueo, elige el token o LP, define la fecha y confirma. La fecha queda on-chain y es verificable. [Herramienta de bloqueo](https://www.gtokentool.com/es/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)
+
 **¿Dónde está el código del contrato?**
 
 El [repositorio de contratos](https://github.com/GTokenTool/GTokenTool-Contract) publica los contratos Solidity; las direcciones se verifican en el explorador.
 
-**Mi token está bloqueado, ¿qué hago?**
-
-Los bloqueos solo aplican a tus propios tokens y LP. La fecha queda on-chain y la [herramienta de bloqueo](https://www.gtokentool.com/es/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) muestra el estado.
 ## Documentación
 
 - [Guías](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — paso a paso para cada herramienta

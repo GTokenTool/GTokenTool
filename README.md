@@ -99,29 +99,30 @@ Platform fees are quoted per chain and template on the launch page before you co
 
 ## FAQ
 
-**Do I need to code to launch a token?**
+**How do I launch a token on BSC?**
 
-No. Connect a wallet, pick a chain and template, fill in name and supply, then confirm in your wallet.
+Connect a wallet, choose BSC and a token template, fill in name and supply, then confirm in your wallet. Other EVM chains use the same flow; Solana, Sui, Tron and TON have their own sites. [Launch a token](https://www.gtokentool.com/en/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-launch)
 
-**How much does it cost?**
+**What does it cost to launch a token?**
 
-The platform fee depends on the chain and template and is shown on the launch page; you also pay network gas.
+The platform fee depends on chain and template and is shown on the launch page; you also pay network gas.
 
-**Is creating a token the same as listing on an exchange?**
+**How do I add liquidity and start trading?**
 
-No. Launching deploys a contract; trading requires you to add liquidity, and exchange listings are up to the exchange.
+After deploy, open the pool tool, pick your token and a quote token such as BNB or USDT, and add the first buy together with liquidity. The pair can be traded on PancakeSwap and other DEXes right away. [Create a pool](https://www.gtokentool.com/en/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-pool)
 
-**Can I change the name or logo later?**
+**Can I change the name or logo after launch?**
 
-Yes for name, symbol and logo in the token console. Tax and reward parameters are fixed at deploy for most templates.
+Yes — name, symbol and logo can be updated in the token console. Tax and reward parameters are fixed at deploy for most templates.
 
-**Where is the contract source?**
+**How do I lock tokens or LP?**
+
+Open the lock tool, choose the token or LP, set the unlock time and confirm. The unlock time is written on-chain and verifiable. [Lock tool](https://www.gtokentool.com/en/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)
+
+**Where can I see the contract source?**
 
 The [contract repo](https://github.com/GTokenTool/GTokenTool-Contract) publishes the Solidity contracts; deployed addresses can be checked on the block explorer.
 
-**My tokens are locked — what now?**
-
-Locks only apply to your own tokens and LP. The unlock time is on-chain and the [lock tool](https://www.gtokentool.com/en/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) shows the current status.
 ## Docs
 
 - [Documentation](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) — step-by-step guides for every tool

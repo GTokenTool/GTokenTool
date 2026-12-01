@@ -110,29 +110,30 @@ Solana、Sui、Tron、TON 各自有獨立網站與工具集，其中 Solana 覆�
 
 ## 常見問題
 
-**不會寫程式也能發幣嗎？**
+**BSC 怎麼發幣？**
 
-可以。連接錢包、選鏈與範本、填名稱與總量，然後在錢包裡確認部署即可。
+連接錢包、選 BSC 與代幣範本、填名稱與總量，在錢包裡確認即可。其他 EVM 鏈同一套流程，Solana、Sui、Tron、TON 在各自站點操作。[去發幣](https://www.gtokentool.com/zh-TW/tokenfactory?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-launch)
 
-**發一個幣要多少錢？**
+**發幣要多少錢？**
 
-平台服務費隨鏈與範本不同，發幣頁會即時報價；另外需自行支付所在鏈的 gas。
+平台服務費按鏈與範本在發幣頁顯示，另外需自付鏈上 gas。
 
-**建立代幣和「上交易所」是一回事嗎？**
+**發幣後怎麼加池開盤？**
 
-不是。發幣只是把合約部署到鏈上；能不能交易要看自己建池加流動性，是否上交易所由交易所決定。
+部署完成後打開建池工具，選你的代幣與一個報價幣（如 BNB / USDT），可同時完成首次買入並注入流動性，建池後就能在 PancakeSwap 等 DEX 交易。[去建池](https://www.gtokentool.com/zh-TW/createLiquidityAndBuy?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-pool)
 
-**發完之後還能改名字或圖示嗎？**
+**發幣後能改名字和圖示嗎？**
 
-名稱、代號與圖示可在代幣管理更新；稅率、分紅等參數多數在部署時確定。
+可以，名稱、代號與圖示在代幣管理裡改；稅率、分紅等參數多在部署時確定。
 
-**合約原始碼在哪裡能看到？**
+**怎麼鎖倉 / 鎖池？**
+
+打開鎖倉工具，選代幣或 LP、設定解鎖時間並確認，解鎖時間上鏈可查。[去鎖倉](https://www.gtokentool.com/zh-TW/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock)
+
+**代幣合約原始碼在哪看？**
 
 [contract 倉庫](https://github.com/GTokenTool/GTokenTool-Contract) 公開了平台在用的 Solidity 合約，部署後也可在區塊瀏覽器核對。
 
-**代幣被鎖住了怎麼辦？**
-
-鎖倉只作用於你自己的代幣與 LP，解鎖時間寫在鏈上；[鎖倉工具](https://www.gtokentool.com/zh-TW/tokenlock?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=faq-lock) 可查目前狀態。
 ## 文件
 
 - [使用教學](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=main_readme&utm_content=docs) —— 每個工具的步驟指南
